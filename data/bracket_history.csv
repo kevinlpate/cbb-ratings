@@ -1708,3 +1708,336 @@ team_id,team,conf,p_field,p_auto,avg_seed,p_top4_seed,rating,asof,games_played
 2678,VMI Keydets,SoCon,0.6,0.6,15.8,0.0,-14.7,2026-11-23,945
 2400,Mississippi Valley State Delta Devils,SWAC,0.6,0.6,15.9,0.0,-25.7,2026-11-23,945
 2520,Rider Broncs,MAAC,0.5,0.5,15.9,0.0,-20.7,2026-11-23,945
+356,Illinois Fighting Illini,Big Ten,100.0,0.0,1.3,99.2,40.9,2026-11-30,1293
+248,Houston Cougars,Big 12,100.0,0.0,1.4,98.7,38.3,2026-11-30,1293
+2628,TCU Horned Frogs,Big 12,100.0,100.0,10.0,1.3,20.0,2026-11-30,1293
+2483,Oregon Ducks,Big Ten,100.0,100.0,11.3,0.2,17.2,2026-11-30,1293
+57,Florida Gators,SEC,100.0,31.1,2.1,92.7,34.2,2026-11-30,1293
+150,Duke Blue Devils,ACC,99.9,50.1,2.3,91.7,36.8,2026-11-30,1293
+12,Arizona Wildcats,Big 12,99.9,0.0,2.9,83.8,32.1,2026-11-30,1293
+2305,Kansas Jayhawks,Big 12,99.4,0.0,3.3,76.9,31.4,2026-11-30,1293
+97,Louisville Cardinals,ACC,99.2,13.8,3.7,70.2,28.4,2026-11-30,1293
+2641,Texas Tech Red Raiders,Big 12,99.1,0.0,4.2,62.8,30.3,2026-11-30,1293
+258,Virginia Cavaliers,ACC,99.0,12.1,4.3,59.2,27.8,2026-11-30,1293
+238,Vanderbilt Commodores,SEC,99.0,14.8,4.2,63.0,29.5,2026-11-30,1293
+251,Texas Longhorns,SEC,98.8,15.8,3.8,68.4,29.8,2026-11-30,1293
+2250,Gonzaga Bulldogs,Pac-12,98.8,53.1,5.2,44.0,29.7,2026-11-30,1293
+41,UConn Huskies,Big East,98.7,36.3,4.0,65.2,30.7,2026-11-30,1293
+2390,Miami Hurricanes,ACC,98.3,15.7,5.2,46.5,29.0,2026-11-30,1293
+2599,St. John's Red Storm,Big East,98.2,26.0,4.5,57.4,28.2,2026-11-30,1293
+158,Nebraska Cornhuskers,Big Ten,96.6,0.0,5.5,41.2,27.1,2026-11-30,1293
+127,Michigan State Spartans,Big Ten,95.8,0.0,5.0,46.3,27.6,2026-11-30,1293
+2633,Tennessee Volunteers,SEC,95.1,7.2,5.2,45.1,26.2,2026-11-30,1293
+26,UCLA Bruins,Big Ten,94.6,0.0,5.9,34.0,26.8,2026-11-30,1293
+328,Utah State Aggies,Pac-12,91.6,28.8,7.7,10.4,24.6,2026-11-30,1293
+30,USC Trojans,Big Ten,90.5,0.0,6.9,22.0,24.9,2026-11-30,1293
+84,Indiana Hoosiers,Big Ten,90.0,0.0,6.8,22.7,23.2,2026-11-30,1293
+130,Michigan Wolverines,Big Ten,89.3,0.0,6.4,26.3,27.4,2026-11-30,1293
+156,Creighton Bluejays,Big East,89.3,9.0,6.6,25.0,22.5,2026-11-30,1293
+2272,High Point Panthers,Big South,89.1,81.6,11.3,0.0,15.1,2026-11-30,1293
+2294,Iowa Hawkeyes,Big Ten,87.9,0.0,6.9,20.9,26.3,2026-11-30,1293
+252,BYU Cougars,Big 12,87.7,0.0,6.8,20.1,23.8,2026-11-30,1293
+333,Alabama Crimson Tide,SEC,87.5,7.7,5.9,32.7,25.9,2026-11-30,1293
+145,Ole Miss Rebels,SEC,86.8,4.6,6.8,22.8,24.0,2026-11-30,1293
+245,Texas A&M Aggies,SEC,85.6,3.4,7.2,19.4,23.1,2026-11-30,1293
+2608,Saint Mary's Gaels,WCC,83.2,63.3,10.1,0.2,20.0,2026-11-30,1293
+66,Iowa State Cyclones,Big 12,82.7,0.0,7.4,13.6,26.4,2026-11-30,1293
+277,West Virginia Mountaineers,Big 12,82.2,0.0,7.5,12.8,23.3,2026-11-30,1293
+2,Auburn Tigers,SEC,79.5,5.8,7.5,14.6,25.1,2026-11-30,1293
+2132,Cincinnati Bearcats,Big 12,76.7,0.0,7.9,9.7,22.0,2026-11-30,1293
+142,Missouri Tigers,SEC,75.1,3.7,7.6,13.8,23.2,2026-11-30,1293
+239,Baylor Bears,Big 12,74.2,0.0,8.0,8.6,23.8,2026-11-30,1293
+269,Marquette Golden Eagles,Big East,72.8,12.7,8.2,7.8,24.2,2026-11-30,1293
+235,Memphis Tigers,American,68.4,38.3,10.1,0.3,16.5,2026-11-30,1293
+2670,VCU Rams,A-10,66.3,32.1,10.4,0.1,19.0,2026-11-30,1293
+221,Pittsburgh Panthers,ACC,66.3,1.2,8.8,4.5,17.8,2026-11-30,1293
+2752,Xavier Musketeers,Big East,64.9,5.7,8.7,5.6,20.2,2026-11-30,1293
+197,Oklahoma State Cowboys,Big 12,62.5,0.0,8.4,4.8,21.6,2026-11-30,1293
+99,LSU Tigers,SEC,61.2,0.8,8.4,6.2,18.4,2026-11-30,1293
+47,Howard Bison,MEAC,59.2,59.2,15.2,0.0,-3.3,2026-11-30,1293
+2724,Wichita State Shockers,American,59.0,31.3,10.7,0.0,15.3,2026-11-30,1293
+2750,Wright State Raiders,Horizon,57.4,56.4,13.5,0.0,7.5,2026-11-30,1293
+2253,Grand Canyon Lopes,Mountain West,54.5,26.6,10.6,0.1,15.8,2026-11-30,1293
+93,Murray State Racers,MVC,52.4,44.0,11.8,0.0,12.5,2026-11-30,1293
+139,Saint Louis Billikens,A-10,51.6,31.6,10.8,0.1,18.3,2026-11-30,1293
+152,NC State Wolfpack,ACC,51.1,1.4,9.1,2.6,19.3,2026-11-30,1293
+2509,Purdue Boilermakers,Big Ten,50.7,0.0,8.5,3.6,22.1,2026-11-30,1293
+8,Arkansas Razorbacks,SEC,48.1,2.1,9.0,3.1,20.8,2026-11-30,1293
+194,Ohio State Buckeyes,Big Ten,46.9,0.0,8.8,2.9,21.1,2026-11-30,1293
+147,Montana State Bobcats,Big Sky,46.2,46.1,14.1,0.0,5.2,2026-11-30,1293
+259,Virginia Tech Hokies,ACC,45.1,0.8,9.8,1.3,16.4,2026-11-30,1293
+2540,UC Santa Barbara Gauchos,Big West,44.1,38.0,12.1,0.0,10.0,2026-11-30,1293
+167,New Mexico Lobos,Mountain West,43.7,24.4,10.9,0.0,15.5,2026-11-30,1293
+21,San Diego State Aztecs,Pac-12,43.5,7.7,9.7,0.6,17.2,2026-11-30,1293
+305,DePaul Blue Demons,Big East,42.9,2.2,10.0,1.2,16.2,2026-11-30,1293
+2377,McNeese Cowboys,Southland,42.6,42.0,13.8,0.0,5.6,2026-11-30,1293
+87,Notre Dame Fighting Irish,ACC,42.4,0.7,9.6,1.2,15.4,2026-11-30,1293
+2065,Bethune-Cookman Wildcats,SWAC,41.9,41.9,15.7,0.0,-4.6,2026-11-30,1293
+222,Villanova Wildcats,Big East,41.7,3.1,9.6,1.3,18.3,2026-11-30,1293
+135,Minnesota Golden Gophers,Big Ten,40.6,0.0,9.8,0.9,15.9,2026-11-30,1293
+2440,Nevada Wolf Pack,Mountain West,40.1,24.7,10.8,0.0,15.1,2026-11-30,1293
+2507,Providence Friars,Big East,39.6,2.9,9.7,1.0,17.6,2026-11-30,1293
+2900,St. Thomas-Minnesota Tommies,Summit,38.8,38.8,15.0,0.0,1.8,2026-11-30,1293
+61,Georgia Bulldogs,SEC,36.3,1.0,9.8,0.9,18.1,2026-11-30,1293
+112358,Long Island University Sharks,NEC,34.8,34.8,15.9,0.0,-10.0,2026-11-30,1293
+2634,Tennessee State Tigers,OVC,32.7,32.7,14.9,0.0,-4.1,2026-11-30,1293
+275,Wisconsin Badgers,Big Ten,32.4,0.0,9.1,1.1,18.6,2026-11-30,1293
+2630,UT Martin Skyhawks,OVC,32.2,32.2,15.2,0.0,-3.9,2026-11-30,1293
+98,Western Kentucky Hilltoppers,CUSA,32.2,31.5,13.0,0.0,6.9,2026-11-30,1293
+52,Florida State Seminoles,ACC,31.5,0.9,9.9,0.5,16.7,2026-11-30,1293
+2142,Colgate Raiders,Patriot,31.5,31.5,15.1,0.0,-1.7,2026-11-30,1293
+153,North Carolina Tar Heels,ACC,31.1,0.9,9.5,1.1,17.4,2026-11-30,1293
+2349,UMass Lowell River Hawks,America East,30.8,30.8,15.3,0.0,-5.8,2026-11-30,1293
+193,Miami (OH) RedHawks,MAC,30.6,27.7,12.7,0.0,5.8,2026-11-30,1293
+44,American University Eagles,Patriot,30.3,30.3,15.1,0.0,-2.0,2026-11-30,1293
+350,UNC Wilmington Seahawks,CAA,30.3,29.2,13.1,0.0,5.6,2026-11-30,1293
+2110,Central Arkansas Bears,UAC,29.9,29.8,14.4,0.0,0.1,2026-11-30,1293
+2550,Seton Hall Pirates,Big East,29.2,1.1,10.0,0.5,14.1,2026-11-30,1293
+232,Charleston Cougars,CAA,28.3,27.7,13.4,0.0,5.4,2026-11-30,1293
+231,Furman Paladins,SoCon,27.7,27.2,13.7,0.0,3.2,2026-11-30,1293
+96,Kentucky Wildcats,SEC,27.4,1.0,9.4,0.7,18.0,2026-11-30,1293
+261,Vermont Catamounts,America East,26.5,26.5,15.8,0.0,-6.2,2026-11-30,1293
+288,Lipscomb Bisons,ASUN,25.7,25.7,15.3,0.0,-4.5,2026-11-30,1293
+2534,Sam Houston Bearkats,CUSA,25.4,24.6,13.5,0.0,5.2,2026-11-30,1293
+68,Boise State Broncos,Pac-12,24.4,5.1,10.2,0.1,15.0,2026-11-30,1293
+2561,Siena Saints,MAAC,24.1,24.1,15.2,0.0,-5.2,2026-11-30,1293
+2511,Queens University Royals,ASUN,23.8,23.8,15.3,0.0,-4.8,2026-11-30,1293
+120,Maryland Terrapins,Big Ten,23.5,0.0,10.1,0.3,18.4,2026-11-30,1293
+2617,Stephen F. Austin Lumberjacks,Southland,23.4,23.1,14.0,0.0,0.9,2026-11-30,1293
+2541,Santa Clara Broncos,WCC,23.4,17.0,11.7,0.0,10.0,2026-11-30,1293
+219,Pennsylvania Quakers,Ivy,23.3,23.3,14.3,0.0,0.5,2026-11-30,1293
+300,UC Irvine Anteaters,Big West,22.5,21.9,13.5,0.0,5.6,2026-11-30,1293
+2635,Tennessee Tech Golden Eagles,SoCon,22.3,22.1,14.0,0.0,1.0,2026-11-30,1293
+201,Oklahoma Sooners,SEC,22.0,0.5,9.9,0.6,16.0,2026-11-30,1293
+2771,Merrimack Warriors,MAAC,21.3,21.3,15.5,0.0,-5.0,2026-11-30,1293
+2244,George Mason Patriots,A-10,21.2,11.0,11.3,0.0,12.6,2026-11-30,1293
+526,Florida Gulf Coast Eagles,ASUN,20.6,20.6,15.5,0.0,-5.7,2026-11-30,1293
+2006,Akron Zips,MAC,20.6,20.4,13.7,0.0,4.6,2026-11-30,1293
+256,James Madison Dukes,Sun Belt,20.5,20.4,14.0,0.0,2.0,2026-11-30,1293
+2287,Illinois State Redbirds,MVC,19.7,19.3,13.4,0.0,7.2,2026-11-30,1293
+2571,South Dakota State Jackrabbits,Summit,19.7,19.7,15.0,0.0,-3.2,2026-11-30,1293
+2046,Austin Peay Governors,UAC,19.2,19.1,15.0,0.0,-2.9,2026-11-30,1293
+58,South Florida Bulls,American,19.1,14.9,11.9,0.0,10.9,2026-11-30,1293
+2755,Grambling Tigers,SWAC,18.7,18.7,15.5,0.0,-9.8,2026-11-30,1293
+164,Rutgers Scarlet Knights,Big Ten,18.6,0.0,10.5,0.2,14.2,2026-11-30,1293
+171,Columbia Lions,Ivy,18.5,18.4,14.4,0.0,-0.7,2026-11-30,1293
+344,Mississippi State Bulldogs,SEC,18.4,0.4,10.3,0.2,15.3,2026-11-30,1293
+43,Yale Bulldogs,Ivy,17.7,17.7,14.3,0.0,-0.8,2026-11-30,1293
+104,Boston University Terriers,Patriot,17.7,17.6,15.3,0.0,-6.0,2026-11-30,1293
+25,California Golden Bears,ACC,17.4,0.2,10.4,0.2,13.5,2026-11-30,1293
+154,Wake Forest Demon Deacons,ACC,17.2,0.3,10.9,0.1,13.5,2026-11-30,1293
+183,Syracuse Orange,ACC,17.1,0.4,10.7,0.1,14.0,2026-11-30,1293
+46,Georgetown Hoyas,Big East,17.1,0.8,10.5,0.2,12.8,2026-11-30,1293
+2751,Wyoming Cowboys,Mountain West,17.1,11.2,11.8,0.0,11.3,2026-11-30,1293
+3084,Utah Valley Wolverines,Big West,16.8,16.0,13.4,0.0,4.1,2026-11-30,1293
+9,Arizona State Sun Devils,Big 12,16.7,0.0,10.1,0.2,15.6,2026-11-30,1293
+250,UT Arlington Mavericks,UAC,16.3,16.3,15.1,0.0,-3.8,2026-11-30,1293
+2217,Fairfield Stags,MAAC,16.0,16.0,15.4,0.0,-7.2,2026-11-30,1293
+163,Princeton Tigers,Ivy,14.9,14.9,14.5,0.0,-1.7,2026-11-30,1293
+2681,Wagner Seahawks,NEC,14.9,14.9,15.8,0.0,-15.0,2026-11-30,1293
+2803,Bryant Bulldogs,America East,14.6,14.6,15.8,0.0,-10.2,2026-11-30,1293
+2330,Le Moyne Dolphins,NEC,14.0,14.0,15.9,0.0,-15.1,2026-11-30,1293
+119,Towson Tigers,CAA,13.9,13.8,14.4,0.0,1.4,2026-11-30,1293
+2450,Norfolk State Spartans,MEAC,13.7,13.7,16.0,0.0,-14.6,2026-11-30,1293
+2032,Arkansas State Red Wolves,Sun Belt,13.6,13.6,14.2,0.0,-0.8,2026-11-30,1293
+228,Clemson Tigers,ACC,13.2,0.8,10.4,0.1,15.6,2026-11-30,1293
+331,Eastern Washington Eagles,Big Sky,13.2,13.2,15.2,0.0,-4.0,2026-11-30,1293
+2320,Lamar Cardinals,Southland,13.2,13.2,14.9,0.0,-2.7,2026-11-30,1293
+2502,Portland State Vikings,Big Sky,13.1,13.0,15.1,0.0,-3.9,2026-11-30,1293
+236,Chattanooga Mocs,SoCon,13.0,12.9,14.5,0.0,-1.5,2026-11-30,1293
+2567,SMU Mustangs,ACC,13.0,0.4,10.6,0.1,13.5,2026-11-30,1293
+82,UIC Flames,MVC,12.9,12.7,13.8,0.0,4.9,2026-11-30,1293
+2546,Southeast Missouri State Redhawks,OVC,12.6,12.6,15.8,0.0,-10.1,2026-11-30,1293
+338,Kennesaw State Owls,CUSA,12.5,12.4,14.1,0.0,1.4,2026-11-30,1293
+276,Marshall Thundering Herd,Sun Belt,12.4,12.4,14.4,0.0,-1.1,2026-11-30,1293
+2711,Western Michigan Broncos,MAC,12.4,12.0,13.8,0.0,1.5,2026-11-30,1293
+204,Oregon State Beavers,Pac-12,12.2,1.6,10.9,0.0,9.9,2026-11-30,1293
+2439,UNLV Rebels,Mountain West,12.2,8.4,11.9,0.0,9.5,2026-11-30,1293
+314,Iona Gaels,MAAC,12.1,12.1,15.8,0.0,-8.2,2026-11-30,1293
+2011,Alabama State Hornets,SWAC,12.0,12.0,15.8,0.0,-12.7,2026-11-30,1293
+2335,Liberty Flames,CUSA,11.9,11.9,14.3,0.0,1.2,2026-11-30,1293
+2627,Tarleton State Texans,UAC,11.8,11.8,15.1,0.0,-5.7,2026-11-30,1293
+2565,SIU Edwardsville Cougars,OVC,11.6,11.6,15.7,0.0,-10.2,2026-11-30,1293
+45,George Washington Revolutionaries,A-10,11.4,7.6,11.7,0.0,10.5,2026-11-30,1293
+108,Harvard Crimson,Ivy,11.4,11.4,15.2,0.0,-3.6,2026-11-30,1293
+295,Old Dominion Monarchs,Sun Belt,11.2,11.1,14.3,0.0,-1.2,2026-11-30,1293
+2449,North Dakota State Bison,Summit,11.1,11.1,15.6,0.0,-6.8,2026-11-30,1293
+294,Jacksonville Dolphins,ASUN,10.5,10.5,15.6,0.0,-9.5,2026-11-30,1293
+2535,Samford Bulldogs,SoCon,10.5,10.5,14.5,0.0,-2.8,2026-11-30,1293
+2115,Central Connecticut Blue Devils,NEC,10.4,10.4,15.9,0.0,-16.9,2026-11-30,1293
+2193,East Tennessee State Buccaneers,SoCon,10.1,10.1,15.0,0.0,-2.4,2026-11-30,1293
+2649,Toledo Rockets,MAC,10.0,10.0,14.4,0.0,0.6,2026-11-30,1293
+2130,Chicago State Cougars,NEC,9.7,9.7,16.0,0.0,-17.0,2026-11-30,1293
+2515,Radford Highlanders,Big South,9.6,9.6,14.9,0.0,-2.0,2026-11-30,1293
+198,Oral Roberts Golden Eagles,Summit,9.5,9.4,15.1,0.0,-7.2,2026-11-30,1293
+161,Fairleigh Dickinson Knights,NEC,9.4,9.4,15.8,0.0,-17.2,2026-11-30,1293
+326,Texas State Bobcats,Pac-12,9.4,1.3,11.3,0.0,9.5,2026-11-30,1293
+2247,Georgia State Panthers,Sun Belt,9.4,9.4,15.0,0.0,-2.6,2026-11-30,1293
+2459,Northern Illinois Huskies,Horizon,9.2,9.2,15.1,0.0,-4.8,2026-11-30,1293
+172,Cornell Big Red,Ivy,9.1,9.1,14.9,0.0,-4.6,2026-11-30,1293
+2166,Davidson Wildcats,A-10,8.9,5.5,11.7,0.0,9.3,2026-11-30,1293
+2031,Little Rock Trojans,UAC,8.9,8.9,15.5,0.0,-7.3,2026-11-30,1293
+103,Boston College Eagles,ACC,8.2,0.2,11.2,0.0,9.5,2026-11-30,1293
+2729,William & Mary Tribe,CAA,8.2,8.2,14.4,0.0,-1.4,2026-11-30,1293
+2674,Valparaiso Beacons,MVC,8.1,7.8,13.4,0.0,1.8,2026-11-30,1293
+2329,Lehigh Mountain Hawks,Patriot,8.1,8.1,15.7,0.0,-10.0,2026-11-30,1293
+28,UC San Diego Tritons,Big West,8.0,7.9,14.2,0.0,0.1,2026-11-30,1293
+36,Colorado State Rams,Pac-12,7.9,2.0,11.0,0.0,10.8,2026-11-30,1293
+2026,App State Mountaineers,Sun Belt,7.8,7.8,14.3,0.0,-2.7,2026-11-30,1293
+56,Stetson Hatters,ASUN,7.8,7.8,15.8,0.0,-11.4,2026-11-30,1293
+2514,Quinnipiac Bobcats,MAAC,7.7,7.7,15.8,0.0,-10.5,2026-11-30,1293
+70,Idaho Vandals,Big Sky,7.6,7.6,15.3,0.0,-7.3,2026-11-30,1293
+2547,Seattle U Redhawks,WCC,7.4,7.1,13.1,0.0,5.5,2026-11-30,1293
+2579,South Carolina Gamecocks,SEC,7.4,0.0,10.7,0.0,10.3,2026-11-30,1293
+140,Kansas City Roos,Summit,7.1,7.1,15.5,0.0,-9.1,2026-11-30,1293
+2428,North Carolina Central Eagles,MEAC,7.1,7.1,15.9,0.0,-17.8,2026-11-30,1293
+2116,UCF Knights,Big 12,6.9,0.0,10.3,0.0,12.9,2026-11-30,1293
+2569,South Carolina State Bulldogs,MEAC,6.9,6.9,15.9,0.0,-18.1,2026-11-30,1293
+2348,Louisiana Tech Bulldogs,Sun Belt,6.8,6.8,14.8,0.0,-4.0,2026-11-30,1293
+284,Stonehill Skyhawks,NEC,6.8,6.8,15.9,0.0,-19.3,2026-11-30,1293
+2368,Marist Red Foxes,MAAC,6.7,6.7,15.7,0.0,-11.4,2026-11-30,1293
+2010,Alabama A&M Bulldogs,SWAC,6.7,6.7,15.9,0.0,-15.7,2026-11-30,1293
+2504,Prairie View A&M Panthers,SWAC,6.5,6.5,15.9,0.0,-15.9,2026-11-30,1293
+2309,Kent State Golden Flashes,MAC,6.4,6.4,14.3,0.0,-1.6,2026-11-30,1293
+357,Texas A&M-Corpus Christi Islanders,Southland,6.4,6.4,15.4,0.0,-5.9,2026-11-30,1293
+91,Bellarmine Knights,ASUN,6.4,6.4,15.7,0.0,-11.7,2026-11-30,1293
+160,New Hampshire Wildcats,America East,6.1,6.1,15.9,0.0,-14.8,2026-11-30,1293
+2739,Green Bay Phoenix,Horizon,6.0,6.0,15.5,0.0,-6.8,2026-11-30,1293
+166,New Mexico State Aggies,CUSA,6.0,6.0,14.9,0.0,-2.0,2026-11-30,1293
+2382,Mercer Bears,SoCon,6.0,6.0,15.4,0.0,-5.0,2026-11-30,1293
+2717,Western Carolina Catamounts,SoCon,5.9,5.9,15.1,0.0,-5.2,2026-11-30,1293
+2473,Oakland Golden Grizzlies,Horizon,5.8,5.8,15.5,0.0,-6.6,2026-11-30,1293
+233,South Dakota Coyotes,Summit,5.8,5.8,15.7,0.0,-9.9,2026-11-30,1293
+195,Ohio Bobcats,MAC,5.8,5.8,14.2,0.0,-1.9,2026-11-30,1293
+322,Lafayette Leopards,Patriot,5.7,5.7,15.8,0.0,-11.2,2026-11-30,1293
+113,Massachusetts Minutemen,MAC,5.7,5.7,14.3,0.0,-2.1,2026-11-30,1293
+270,Milwaukee Panthers,Horizon,5.7,5.7,15.5,0.0,-6.6,2026-11-30,1293
+2057,Belmont Bruins,MVC,5.7,5.6,14.2,0.0,0.5,2026-11-30,1293
+2870,Purdue Fort Wayne Mastodons,Horizon,5.6,5.6,15.2,0.0,-7.6,2026-11-30,1293
+399,UAlbany Great Danes,America East,5.6,5.6,15.9,0.0,-15.5,2026-11-30,1293
+2066,Binghamton Bearcats,America East,5.4,5.4,15.9,0.0,-15.7,2026-11-30,1293
+2181,Drake Bulldogs,MVC,5.4,5.3,14.5,0.0,0.5,2026-11-30,1293
+2582,Southern Jaguars,SWAC,5.3,5.3,15.9,0.0,-15.8,2026-11-30,1293
+2000,Abilene Christian Wildcats,UAC,5.2,5.2,15.4,0.0,-10.6,2026-11-30,1293
+2378,UMBC Retrievers,America East,5.2,5.2,16.0,0.0,-15.7,2026-11-30,1293
+2168,Dayton Flyers,A-10,5.1,4.1,12.0,0.0,8.6,2026-11-30,1293
+2454,North Florida Ospreys,ASUN,5.1,5.1,15.7,0.0,-12.4,2026-11-30,1293
+311,Maine Black Bears,America East,5.1,5.1,15.9,0.0,-15.4,2026-11-30,1293
+2453,North Alabama Lions,UAC,5.0,5.0,15.3,0.0,-9.9,2026-11-30,1293
+2463,Cal State Northridge Matadors,Big West,5.0,5.0,14.6,0.0,-1.7,2026-11-30,1293
+2277,Houston Christian Huskies,Southland,5.0,5.0,15.1,0.0,-7.6,2026-11-30,1293
+2296,Jackson State Tigers,SWAC,5.0,5.0,16.0,0.0,-16.8,2026-11-30,1293
+202,Tulsa Golden Hurricane,American,4.9,4.5,12.9,0.0,5.1,2026-11-30,1293
+6,South Alabama Jaguars,Sun Belt,4.9,4.9,15.1,0.0,-4.8,2026-11-30,1293
+2653,Troy Trojans,Sun Belt,4.9,4.9,14.9,0.0,-5.2,2026-11-30,1293
+2154,Coppin State Eagles,MEAC,4.9,4.9,16.0,0.0,-19.9,2026-11-30,1293
+292,UT Rio Grande Valley Vaqueros,Southland,4.7,4.7,15.3,0.0,-7.9,2026-11-30,1293
+2086,Butler Bulldogs,Big East,4.7,0.3,11.1,0.0,11.2,2026-11-30,1293
+149,Montana Grizzlies,Big Sky,4.7,4.7,15.3,0.0,-9.1,2026-11-30,1293
+2182,Drexel Dragons,CAA,4.5,4.5,14.8,0.0,-4.2,2026-11-30,1293
+2229,Florida International Panthers,CUSA,4.5,4.4,14.7,0.0,-3.8,2026-11-30,1293
+3101,Utah Tech Trailblazers,Big Sky,4.4,4.4,15.6,0.0,-9.6,2026-11-30,1293
+2437,Omaha Mavericks,Summit,4.3,4.3,15.6,0.0,-12.2,2026-11-30,1293
+249,North Texas Mean Green,American,4.2,3.9,12.9,0.0,4.4,2026-11-30,1293
+301,San Diego Toreros,WCC,4.1,3.6,12.6,0.0,2.1,2026-11-30,1293
+2523,Robert Morris Colonials,Horizon,4.1,4.1,15.6,0.0,-8.7,2026-11-30,1293
+2619,Stony Brook Seawolves,CAA,4.1,4.1,14.9,0.0,-5.5,2026-11-30,1293
+2529,Sacred Heart Pioneers,MAAC,4.1,4.1,15.8,0.0,-13.9,2026-11-30,1293
+264,Washington Huskies,Big Ten,4.0,0.0,10.9,0.0,9.0,2026-11-30,1293
+2393,Middle Tennessee Blue Raiders,CUSA,3.9,3.9,14.5,0.0,-3.8,2026-11-30,1293
+2198,Eastern Kentucky Colonels,UAC,3.8,3.8,15.6,0.0,-11.4,2026-11-30,1293
+2572,Southern Miss Golden Eagles,Sun Belt,3.8,3.8,15.1,0.0,-6.2,2026-11-30,1293
+155,North Dakota Fighting Hawks,Summit,3.8,3.8,15.8,0.0,-11.9,2026-11-30,1293
+2199,Eastern Michigan Eagles,MAC,3.7,3.7,14.4,0.0,-3.7,2026-11-30,1293
+2815,Lindenwood Lions,OVC,3.7,3.7,15.9,0.0,-16.3,2026-11-30,1293
+88,Southern Indiana Screaming Eagles,OVC,3.6,3.6,15.9,0.0,-15.6,2026-11-30,1293
+2169,Delaware State Hornets,MEAC,3.6,3.6,16.0,0.0,-21.7,2026-11-30,1293
+2239,Cal State Fullerton Titans,Big West,3.5,3.5,14.3,0.0,-3.4,2026-11-30,1293
+24,Stanford Cardinal,ACC,3.5,0.1,11.1,0.0,10.6,2026-11-30,1293
+2464,Northern Arizona Lumberjacks,Big Sky,3.4,3.4,15.5,0.0,-10.0,2026-11-30,1293
+2754,Youngstown State Penguins,Horizon,3.3,3.3,15.4,0.0,-9.2,2026-11-30,1293
+2351,Loyola Marymount Lions,WCC,3.1,3.1,13.8,0.0,2.1,2026-11-30,1293
+189,Bowling Green Falcons,MAC,3.1,3.1,14.6,0.0,-4.0,2026-11-30,1293
+2084,Buffalo Bulls,MAC,3.0,3.0,14.8,0.0,-5.3,2026-11-30,1293
+213,Penn State Nittany Lions,Big Ten,3.0,0.0,11.0,0.0,9.1,2026-11-30,1293
+2097,Campbell Fighting Camels,CAA,2.9,2.9,15.3,0.0,-5.0,2026-11-30,1293
+2638,UTEP Miners,Mountain West,2.8,2.3,12.5,0.0,3.0,2026-11-30,1293
+2363,Manhattan Jaspers,MAAC,2.8,2.8,15.9,0.0,-14.7,2026-11-30,1293
+2210,Elon Phoenix,CAA,2.8,2.8,15.3,0.0,-5.6,2026-11-30,1293
+13,Cal Poly Mustangs,Big West,2.8,2.7,14.6,0.0,-4.1,2026-11-30,1293
+2405,Monmouth Hawks,CAA,2.7,2.7,15.4,0.0,-5.8,2026-11-30,1293
+225,Brown Bears,Ivy,2.7,2.7,15.8,0.0,-11.0,2026-11-30,1293
+2226,Florida Atlantic Owls,American,2.6,2.4,12.9,0.0,2.6,2026-11-30,1293
+2379,Maryland Eastern Shore Hawks,MEAC,2.6,2.6,16.0,0.0,-22.9,2026-11-30,1293
+2747,Wofford Terriers,SoCon,2.6,2.6,15.2,0.0,-8.5,2026-11-30,1293
+159,Dartmouth Big Green,Ivy,2.5,2.5,15.6,0.0,-11.1,2026-11-30,1293
+2506,Presbyterian Blue Hose,Big South,2.4,2.4,15.5,0.0,-9.9,2026-11-30,1293
+2640,Texas Southern Tigers,SWAC,2.3,2.3,16.0,0.0,-18.7,2026-11-30,1293
+2344,Longwood Lancers,Big South,2.2,2.2,15.5,0.0,-9.5,2026-11-30,1293
+253,Southern Utah Thunderbirds,Big Sky,2.2,2.2,15.8,0.0,-12.3,2026-11-30,1293
+2275,Hofstra Pride,CAA,2.2,2.2,15.1,0.0,-6.3,2026-11-30,1293
+2429,Charlotte 49ers,American,2.2,1.8,12.9,0.0,2.3,2026-11-30,1293
+2413,Morehead State Eagles,OVC,2.1,2.1,16.0,0.0,-17.7,2026-11-30,1293
+2083,Bucknell Bison,Patriot,2.1,2.1,16.0,0.0,-16.9,2026-11-30,1293
+2458,Northern Colorado Bears,Big Sky,2.1,2.1,15.7,0.0,-11.5,2026-11-30,1293
+16,Sacramento State Hornets,Big West,2.0,2.0,15.1,0.0,-6.0,2026-11-30,1293
+309,Louisiana Ragin' Cajuns,Sun Belt,2.0,2.0,15.3,0.0,-9.7,2026-11-30,1293
+304,Idaho State Bengals,Big Sky,2.0,2.0,15.8,0.0,-12.2,2026-11-30,1293
+2426,Navy Midshipmen,Patriot,2.0,2.0,15.9,0.0,-14.8,2026-11-30,1293
+2415,Morgan State Bears,MEAC,2.0,2.0,16.0,0.0,-23.1,2026-11-30,1293
+324,Coastal Carolina Chanticleers,Sun Belt,2.0,2.0,15.5,0.0,-8.5,2026-11-30,1293
+2623,Missouri State Bears,CUSA,2.0,2.0,14.7,0.0,-7.4,2026-11-30,1293
+2545,SE Louisiana Lions,Southland,1.9,1.9,15.7,0.0,-10.6,2026-11-30,1293
+116,Mount St. Mary's Mountaineers,MAAC,1.9,1.9,15.9,0.0,-16.2,2026-11-30,1293
+2737,Winthrop Eagles,Big South,1.9,1.9,15.8,0.0,-9.7,2026-11-30,1293
+2492,Pepperdine Waves,WCC,1.8,1.8,14.0,0.0,-1.0,2026-11-30,1293
+2350,Loyola Chicago Ramblers,A-10,1.8,1.4,12.9,0.0,4.7,2026-11-30,1293
+2230,Fordham Rams,A-10,1.8,1.2,12.4,0.0,3.8,2026-11-30,1293
+23,San José State Spartans,Mountain West,1.8,1.5,13.4,0.0,2.2,2026-11-30,1293
+2184,Duquesne Dukes,A-10,1.7,1.2,12.5,0.0,3.4,2026-11-30,1293
+79,Southern Illinois Salukis,MVC,1.7,1.7,15.0,0.0,-3.9,2026-11-30,1293
+349,Army Black Knights,Patriot,1.7,1.7,15.8,0.0,-16.4,2026-11-30,1293
+227,Rhode Island Rams,A-10,1.7,1.1,12.3,0.0,4.0,2026-11-30,1293
+27,UC Riverside Highlanders,Big West,1.7,1.7,14.5,0.0,-5.4,2026-11-30,1293
+2539,San Francisco Dons,WCC,1.7,1.7,14.1,0.0,-0.5,2026-11-30,1293
+55,Jacksonville State Gamecocks,CUSA,1.7,1.7,15.2,0.0,-7.1,2026-11-30,1293
+2460,Northern Iowa Panthers,MVC,1.7,1.7,15.0,0.0,-4.4,2026-11-30,1293
+179,St. Bonaventure Bonnies,A-10,1.6,1.0,12.4,0.0,4.1,2026-11-30,1293
+279,Pacific Tigers,WCC,1.6,1.6,14.3,0.0,-0.8,2026-11-30,1293
+48,Delaware Blue Hens,CUSA,1.6,1.6,15.1,0.0,-7.5,2026-11-30,1293
+2430,UNC Greensboro Spartans,SoCon,1.6,1.6,15.4,0.0,-10.3,2026-11-30,1293
+94,Northern Kentucky Norse,Horizon,1.5,1.5,15.6,0.0,-11.6,2026-11-30,1293
+2603,Saint Joseph's Hawks,A-10,1.5,0.9,12.1,0.0,2.6,2026-11-30,1293
+257,Richmond Spiders,A-10,1.4,1.3,13.2,0.0,3.0,2026-11-30,1293
+2050,Ball State Cardinals,MAC,1.4,1.4,15.0,0.0,-7.3,2026-11-30,1293
+315,Niagara Purple Eagles,MAAC,1.3,1.3,15.9,0.0,-18.0,2026-11-30,1293
+2466,Northwestern State Demons,Southland,1.3,1.3,15.7,0.0,-11.8,2026-11-30,1293
+38,Colorado Buffaloes,Big 12,1.3,0.0,11.1,0.0,9.5,2026-11-30,1293
+2692,Weber State Wildcats,Big Sky,1.3,1.3,15.8,0.0,-13.8,2026-11-30,1293
+325,Cleveland State Vikings,Horizon,1.2,1.2,15.6,0.0,-12.7,2026-11-30,1293
+111,Northeastern Huskies,CAA,1.2,1.2,15.6,0.0,-8.4,2026-11-30,1293
+77,Northwestern Wildcats,Big Ten,1.1,0.0,11.2,0.0,7.6,2026-11-30,1293
+218,Temple Owls,American,1.1,1.1,13.8,0.0,-0.1,2026-11-30,1293
+2127,Charleston Southern Buccaneers,Big South,1.1,1.1,15.6,0.0,-11.4,2026-11-30,1293
+2612,Saint Peter's Peacocks,MAAC,1.0,1.0,16.0,0.0,-18.6,2026-11-30,1293
+85,IU Indianapolis Jaguars,Horizon,1.0,1.0,15.5,0.0,-13.3,2026-11-30,1293
+2427,UNC Asheville Bulldogs,Big South,1.0,1.0,15.8,0.0,-12.2,2026-11-30,1293
+2710,Western Illinois Leathernecks,OVC,0.9,0.9,16.0,0.0,-21.5,2026-11-30,1293
+2447,Nicholls Colonels,Southland,0.8,0.8,15.7,0.0,-13.4,2026-11-30,1293
+2837,East Texas A&M Lions,Southland,0.8,0.8,15.6,0.0,-14.2,2026-11-30,1293
+5,UAB Blazers,American,0.8,0.8,13.4,0.0,-0.9,2026-11-30,1293
+2643,The Citadel Bulldogs,SoCon,0.8,0.8,15.4,0.0,-12.7,2026-11-30,1293
+71,Bradley Braves,MVC,0.8,0.8,15.1,0.0,-6.6,2026-11-30,1293
+2885,NJIT Highlanders,America East,0.8,0.8,16.0,0.0,-21.6,2026-11-30,1293
+62,Hawai'i Rainbow Warriors,Mountain West,0.8,0.7,13.3,0.0,-1.5,2026-11-30,1293
+290,Georgia Southern Eagles,Sun Belt,0.8,0.8,15.5,0.0,-11.0,2026-11-30,1293
+2117,Central Michigan Chippewas,MAC,0.7,0.7,15.6,0.0,-9.3,2026-11-30,1293
+2352,Loyola Maryland Greyhounds,Patriot,0.7,0.7,16.0,0.0,-19.3,2026-11-30,1293
+265,Washington State Cougars,Pac-12,0.7,0.4,12.4,0.0,5.4,2026-11-30,1293
+339,Evansville Purple Aces,MVC,0.7,0.7,15.2,0.0,-8.3,2026-11-30,1293
+2934,Cal State Bakersfield Roadrunners,Big West,0.6,0.6,15.4,0.0,-8.4,2026-11-30,1293
+2400,Mississippi Valley State Delta Devils,SWAC,0.6,0.6,16.0,0.0,-24.7,2026-11-30,1293
+2448,North Carolina A&T Aggies,CAA,0.6,0.6,15.2,0.0,-12.2,2026-11-30,1293
+50,Florida A&M Rattlers,SWAC,0.5,0.5,16.0,0.0,-24.8,2026-11-30,1293
+299,Long Beach State Beach,Big West,0.5,0.5,15.5,0.0,-9.6,2026-11-30,1293
+2197,Eastern Illinois Panthers,OVC,0.5,0.5,15.9,0.0,-23.4,2026-11-30,1293
