@@ -132,6 +132,19 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
 .pr .schart .sbpr { fill: none; stroke: var(--color-fg); stroke-width: 1.5; }
 .pr tr.click { cursor: pointer; }
 .pr tr.click:hover td, .pr tr.click:focus td { background: var(--color-bg); }
+.pr .wpbox svg { display: block; overflow: visible; }
+.pr .wpbox .grid { stroke: var(--color-border-line); }
+.pr .wpbox .zero { stroke: var(--color-fg-muted); stroke-dasharray: 3 3; }
+.pr .wpbox .ax { fill: var(--color-fg-muted); font-size: 11px; }
+.pr .wpbox .wpline { fill: none; stroke: var(--color-fg); stroke-width: 2; }
+.pr .wpbox .wppre { fill: var(--color-panel); stroke: var(--color-fg); stroke-width: 2; }
+.pr .wpbox .wprule { stroke: var(--color-fg-muted); }
+.pr .wpbox .wpdot { fill: var(--color-fg); }
+.pr #gp-hover { min-height: 1.4em; font-variant-numeric: tabular-nums; }
+.pr tr.gp-tot td { font-weight: var(--cds-font-weight-medium); border-top: 2px solid var(--color-border-line); }
+.pr #gp-flow { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); }
+@media (max-width: 720px) { .pr #game-card td.team { min-width: 7rem; } .pr #game-card td, .pr #game-card th { padding-left: 4px; padding-right: 4px; } }
+.pr #game-card .pf-head h2 { margin-bottom: var(--cds-gap-xs); }
 </style>
 
 <div class="pr">
@@ -384,7 +397,7 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
       <div><h3 class="sub-h">Offense</h3><div id="tp-ochart" class="lolli" data-source="teams"></div></div>
       <div><h3 class="sub-h">Defense</h3><div id="tp-dchart" class="lolli" data-source="teams"></div></div>
     </div>
-    <h3 class="sub-h">Schedule</h3>
+    <h3 class="sub-h">Schedule <span class="note" style="font-weight:400">· click a game for its page</span></h3>
     <p class="note" id="tp-sched-note">—</p>
     <div class="scroll" style="max-height: 420px">
       <table id="team-sched" data-source="team_games" data-row-key="game_id">
@@ -470,6 +483,38 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
     </div>
     </div>
     </div>
+    </div>
+  </section>
+
+  <section class="card" data-tab="teams" id="game-card" hidden>
+    <p class="note" id="gp-empty" style="margin:0">Click a game in the schedule above to open its page: our pregame line, the win probability chart, team and player box scores, and player grades.</p>
+    <div id="gp-body" hidden>
+      <div class="pf-head">
+        <div>
+          <h2 id="gp-title">—</h2>
+          <p class="note" id="gp-sub" style="margin-bottom:0">—</p>
+        </div>
+        <div class="controls" style="margin:0"><button type="button" class="sbtn" id="gp-back">Back to schedule</button></div>
+      </div>
+      <p id="gp-line" style="margin: var(--cds-gap-md) 0">—</p>
+      <div id="gp-wp-wrap">
+        <h3 class="sub-h">Win probability</h3>
+        <p class="note" id="gp-hover"></p>
+        <div id="gp-wp" class="wpbox"></div>
+        <div class="tiles minis" id="gp-flow"></div>
+        <p class="note" id="gp-wp-note"></p>
+      </div>
+      <div id="gp-team-wrap">
+        <h3 class="sub-h">Team box</h3>
+        <div class="scroll" style="max-height:none">
+          <table id="gp-team">
+            <thead><tr><th class="l">Team</th><th>Pts</th><th class="hide-narrow">Poss.</th><th>Pts/100</th><th class="hide-narrow">eFG%</th><th class="hide-narrow">TO%</th><th class="hide-narrow">OR%</th><th class="hide-narrow">FT rate</th><th class="hide-narrow">3PA rate</th><th>Vs. line</th><th>Game rating</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="note" id="gp-team-note"></p>
+      </div>
+      <div id="gp-players"></div>
     </div>
   </section>
 
@@ -906,6 +951,7 @@ dash.onData(() => {
 <script src="js/games.js"></script>
 <script src="js/resume.js"></script>
 <script src="js/bracket.js"></script>
+<script src="js/gamepage.js"></script>
 
 </main>
 <footer class="site-foot"><div class="in">Projections, not betting advice. Ratings and predictions are Pace &amp; Pate Analytics' own model, built from ESPN data via sportsdataverse (hoopR). Win probabilities above 99% are shown as &gt;99%.</div></footer>

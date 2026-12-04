@@ -321,6 +321,9 @@
       + (left.length ? ` · ${left.length} D1 games left, ${f1(expLeft)} expected wins` : '') + '. Games vs non-D1 teams aren\'t listed.' : 'No D1 games in this view.');
     tb.replaceChildren(...rows.map(r => {
       const tr = document.createElement('tr'); tr.dataset.key = r.game_id;
+      const openG = () => window.pnpGame && window.pnpGame.open({ season: r.season, game_id: r.game_id, team_id: curTeamId });
+      tr.classList.add('click'); tr.tabIndex = 0; tr.title = 'Open the game page';
+      tr.addEventListener('click', openG); tr.addEventListener('keydown', e => { if (e.key === 'Enter') openG(); });
       const I = v.info[r.season] || {}; const o = (I.by || {})[String(r.opp_id)] || {};
       const cell = (text, cls, title) => { const td = document.createElement('td'); if (cls) td.className = cls; td.textContent = text; if (title) td.title = title; tr.append(td); return td; };
       const narrow = window.matchMedia('(max-width: 720px)').matches;
