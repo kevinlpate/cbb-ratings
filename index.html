@@ -704,6 +704,36 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
     </div>
     <p class="note">Margin = projected margin for the favorite. "vs." = neutral site. Win prob. is the favorite's chance; above 99% shows as >99%.</p>
   </section>
+  <section class="card" data-tab="games" hidden>
+    <h2>Recent results</h2>
+    <p class="note">Every D1-vs-D1 final from the last seven game days. <b>Winner's chance</b> = what we gave the winner the morning of the game (⚑ = won with under 40%). <b>Excitement</b> = how much the win probability line moved during the game (median game about 2.7; 8+ is a wild one). Ranks are this morning's. Click a game for its page: win probability chart, box scores and player grades. Projections, not betting advice.</p>
+    <div class="controls">
+      <select id="rday" aria-label="Day"><option value="">Last 7 game days</option></select>
+      <select id="rsort" aria-label="Sort by">
+        <option value="date">Sort: date</option>
+        <option value="swing">Sort: most exciting</option>
+        <option value="upset">Sort: biggest upsets</option>
+      </select>
+      <select id="rfilter" aria-label="Show">
+        <option value="">All games</option>
+        <option value="upset">Upsets (⚑)</option>
+        <option value="close">Close games (5 or fewer, or OT)</option>
+      </select>
+      <input type="search" id="rq" placeholder="Search teams" aria-label="Search teams">
+    </div>
+    <p class="note" id="rcount">—</p>
+    <div class="scroll">
+      <table id="recent-table" data-source="team_games" data-row-key="game_id">
+        <thead><tr>
+          <th class="l">Day</th>
+          <th class="l">Result</th>
+          <th>Winner's chance</th>
+          <th class="hide-narrow">Excitement</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
   <section class="card" data-tab="bracket" hidden>
     <h2>Bracketology, 2027 NCAA tournament (76 teams)</h2>
     <p class="note" id="basof">—</p>
@@ -952,6 +982,7 @@ dash.onData(() => {
 <script src="js/resume.js"></script>
 <script src="js/bracket.js"></script>
 <script src="js/gamepage.js"></script>
+<script src="js/recent.js"></script>
 
 </main>
 <footer class="site-foot"><div class="in">Projections, not betting advice. Ratings and predictions are Pace &amp; Pate Analytics' own model, built from ESPN data via sportsdataverse (hoopR). Win probabilities above 99% are shown as &gt;99%.</div></footer>
