@@ -95,7 +95,7 @@
     const t = el('table'); t.className = 'gp-players';
     const head = [['Player', 'l'], ['Min', 'hide-narrow'], ['Pts'], ['FG', 'hide-narrow'], ['3PT', 'hide-narrow'], ['FT', 'hide-narrow'], ['Reb'], ['Ast'],
       ['Stl', 'hide-narrow'], ['Blk', 'hide-narrow'], ['TO', 'hide-narrow'], ['PF', 'hide-narrow'], ['+/−', 'hide-narrow'], ['TS%', 'hide-narrow'],
-      ['Usg%', 'hide-narrow'], ['Game score'], ['Grade']];
+      ['Usg%', 'hide-narrow'], ['Game score', 'hide-narrow'], ['Adj. score'], ['Grade']];
     const thr = el('tr'); head.forEach(([x, c]) => thr.append(el('th', c || '', x))); const th = el('thead'); th.append(thr); t.append(th);
     const tb = el('tbody');
     const rows = P.slice().sort((a, b) => (n(b.starter) - n(a.starter)) || (n(b.mins) - n(a.mins)));
@@ -103,12 +103,12 @@
       [p.fgm + '-' + p.fga, 'hide-narrow'], [p.tpm + '-' + p.tpa, 'hide-narrow'], [p.ftm + '-' + p.fta, 'hide-narrow'],
       [f0(n(p.oreb) + n(p.dreb))], [f0(n(p.ast))], [f0(n(p.stl)), 'hide-narrow'], [f0(n(p.blk)), 'hide-narrow'], [f0(n(p.tov)), 'hide-narrow'],
       [f0(n(p.pf)), 'hide-narrow'], [p.pm === '' ? '—' : (n(p.pm) > 0 ? '+' : n(p.pm) < 0 ? '−' : '') + Math.abs(n(p.pm)), 'hide-narrow'],
-      [p.ts === '' ? '—' : f1(n(p.ts)), 'hide-narrow'], [p.usg === '' ? '—' : f1(n(p.usg)), 'hide-narrow'], [f1(n(p.gmsc))], [null, 'gcell', p]];
+      [p.ts === '' ? '—' : f1(n(p.ts)), 'hide-narrow'], [p.usg === '' ? '—' : f1(n(p.usg)), 'hide-narrow'], [f1(n(p.gmsc)), 'hide-narrow'], [p.gmsc_adj === '' || p.gmsc_adj == null ? '—' : f1(n(p.gmsc_adj))], [null, 'gcell', p]];
     rows.forEach(p => {
       const tr = el('tr');
       cellsOf(p).forEach(([x, c, pp]) => {
         const td = el('td', c || '');
-        if (c === 'gcell') { const g = n(pp.gs_pct); if (Number.isNaN(g)) td.textContent = '—'; else { const s = el('span', 'grade sm g' + grade(g)[0], grade(g)); s.title = f0(g) + 'th percentile of player-games this season (10+ minutes)'; td.append(s); } }
+        if (c === 'gcell') { const g = n(pp.gs_pct); if (Number.isNaN(g)) td.textContent = '—'; else { const s = el('span', 'grade sm g' + grade(g)[0], grade(g)); s.title = f0(g) + 'th percentile of adjusted game scores this season (player-games with 10+ minutes)'; td.append(s); } }
         else td.textContent = x;
         tr.append(td);
       });
@@ -118,7 +118,7 @@
     const tot = el('tr', 'gp-tot');
     [['Team', 'l team'], [f0(S('mins')), 'hide-narrow'], [f0(S('pts'))], [S('fgm') + '-' + S('fga'), 'hide-narrow'], [S('tpm') + '-' + S('tpa'), 'hide-narrow'],
       [S('ftm') + '-' + S('fta'), 'hide-narrow'], [f0(S('oreb') + S('dreb'))], [f0(S('ast'))], [f0(S('stl')), 'hide-narrow'], [f0(S('blk')), 'hide-narrow'],
-      [f0(S('tov')), 'hide-narrow'], [f0(S('pf')), 'hide-narrow'], ['', 'hide-narrow'], ['', 'hide-narrow'], ['', 'hide-narrow'], [''], ['']]
+      [f0(S('tov')), 'hide-narrow'], [f0(S('pf')), 'hide-narrow'], ['', 'hide-narrow'], ['', 'hide-narrow'], ['', 'hide-narrow'], ['', 'hide-narrow'], [''], ['']]
       .forEach(([x, c]) => tot.append(el('td', c || '', x)));
     tb.append(tot); t.append(tb); sc.append(t); wrap.append(h, sc);
   }
@@ -205,7 +205,7 @@
       if (P.length) {
         [[me.team_id, A], [me.opp_id, B]].forEach(([id, name]) => playerTable(pw, name, P.filter(p => String(p.team_id) === String(id))));
         const nopm = P.every(p => p.pm === '');
-        pw.append(el('p', 'note', '* = starter. Game score (Hollinger): points + 0.4 FGM − 0.7 FGA − 0.4 missed FT + 0.7 OReb + 0.3 DReb + steals + 0.7 assists + 0.7 blocks − 0.4 fouls − turnovers; a typical starter\'s night is about 7. Grade = percentile of that game score among all 2026-27 player-games with 10+ minutes (one game is a small sample). TS% = points / (2 × (FGA + 0.44 FTA)). Usg% = share of team plays used while on the floor. +/− = team points minus opponent points while on the floor, from play-by-play substitutions'
+        pw.append(el('p', 'note', '* = starter. Game score (Hollinger): points + 0.4 FGM − 0.7 FGA − 0.4 missed FT + 0.7 OReb + 0.3 DReb + steals + 0.7 assists + 0.7 blocks − 0.4 fouls − turnovers; a typical starter\'s night is about 7. Adj. score = game score corrected for the opponent\'s defense, its pace and home/road, in this player\'s minutes (from how those move players\' game scores this season; today\'s ratings). Grade = percentile of the adjusted score among all 2026-27 player-games with 10+ minutes (one game is a small sample). The box score itself is as played. TS% = points / (2 × (FGA + 0.44 FTA)). Usg% = share of team plays used while on the floor. +/− = team points minus opponent points while on the floor, from play-by-play substitutions'
           + (nopm ? ' (not shown for this game: the substitution log doesn\'t add up).' : '.')));
       } else if (fin && cur.season === NOW_S) pw.append(el('p', 'note', 'Player box score not available yet.'));
     }

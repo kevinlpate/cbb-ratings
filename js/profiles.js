@@ -48,6 +48,43 @@
     });
   }
 
+  // ---- players: BPR with the schedule adjustment from the game-pages build (player_adj) ----
+  // adj_o / adj_d move the box-score half of BPR for the defenses, offenses and venues a player has faced
+  // (court impact is already opponent-adjusted); percentiles and grades are then recomputed the same way:
+  // qualified players ranked among qualified players (overall and within position group), others placed against them.
+  let pdCache = { src: null, adj: null, out: null };
+  function playersData() {
+    const st = dash.data('players'); if (st.status !== 'ok') return st;
+    const A = dash.data('player_adj_2027');
+    if (A.status !== 'ok') return { status: 'ok', data: st.data, adjusted: false, adjLoading: A.status === 'loading' };
+    if (pdCache.src === st.data && pdCache.adj === A.data) return pdCache.out;
+    const by = {}; A.data.forEach(a => { by[String(a.athlete_id)] = a; });
+    const rows = st.data.map(r => {
+      const a = by[String(r.athlete_id)] || {}; const ao = n(a.adj_o) || 0, ad = n(a.adj_d) || 0;
+      const o = n(r.bpr_o) + ao, d = n(r.bpr_d) + ad;
+      return Object.assign({}, r, { bpr_raw: n(r.bpr), bpr_o: o, bpr_d: d, bpr: o + d, sched: ao + ad, sched_o: ao, sched_d: ad,
+        opp_net: n(a.opp_net), adj_games: n(a.games) });
+    });
+    const pct = (keyf, groupf) => {
+      const groups = {};
+      rows.forEach(r => { if (String(r.qualified) === 'True' && !Number.isNaN(keyf(r))) (groups[groupf(r)] = groups[groupf(r)] || []).push(keyf(r)); });
+      Object.values(groups).forEach(v => v.sort((x, y) => x - y));
+      return (r) => {
+        const v = keyf(r), arr = groups[groupf(r)]; if (Number.isNaN(v) || !arr || !arr.length) return NaN;
+        const lo = d3.bisectLeft(arr, v), hi = d3.bisectRight(arr, v);
+        return Math.round(100 * (String(r.qualified) === 'True' ? (lo + hi + 1) / 2 : hi) / arr.length);
+      };
+    };
+    const P = {};
+    ['bpr', 'bpr_o', 'bpr_d'].forEach(k => { P[k] = [pct(r => r[k], () => 'all'), pct(r => r[k], r => r.group)]; });
+    rows.forEach(r => {
+      const v = {}; ['bpr', 'bpr_o', 'bpr_d'].forEach(k => { v[k + '_p'] = P[k][0](r); v[k + '_pg'] = P[k][1](r); });
+      Object.assign(r, v); r.grade = grade(r.bpr_p); r.grade_o = grade(r.bpr_o_p); r.grade_d = grade(r.bpr_d_p);
+    });
+    pdCache = { src: st.data, adj: A.data, out: { status: 'ok', data: rows, adjusted: true } };
+    return pdCache.out;
+  }
+
   // ---- players ----
   const SK = [['3PT %', 'tpm_pct', v => f1(v) + '%'], ['2PT %', 'fg2m_pct', v => f1(v) + '%'], ['FT %', 'ftm_pct', v => f1(v) + '%'],
     ['Off. rebounds', 'oreb100', f1], ['Def. rebounds', 'dreb100', f1], ['Assists', 'ast100', f1], ['Turnovers', 'tov100', f1],
@@ -56,7 +93,7 @@
   const pk = (k) => k + (basis === 'pos' ? '_pg' : '_p');
 
   function drawPlayer() {
-    const st = dash.data('players'); const card = $('player-profile');
+    const st = playersData(); const card = $('player-profile');
     if (st.status !== 'ok') return;
     const r = st.data.find(x => String(x.athlete_id) === String(curPlayer)) || st.data[0]; if (!r) return;
     curPlayer = r.athlete_id;
@@ -72,6 +109,10 @@
     [['pts100', 'pp-pts', 'pp-g1', f1], ['reb100', 'pp-reb', 'pp-g2', f1], ['play100', 'pp-play', 'pp-g3', sg], ['court', 'pp-court', 'pp-g4', sg]].forEach(([k, v, g, fm]) => {
       setText(v, fm(n(r[k]))); setGrade(g, grade(n(r[pk(k)])));
     });
+    setText('pp-sched', !st.adjusted ? (st.adjLoading ? 'Loading schedule adjustment…' : 'Schedule adjustment unavailable: BPR as built from the box score and lineups.')
+      : Number.isNaN(n(r.opp_net)) ? 'No 2026-27 D1 games yet, so no schedule adjustment.'
+      : 'Schedule-adjusted: ' + sg(n(r.sched)) + ' (offense ' + sg(n(r.sched_o)) + ', defense ' + sg(n(r.sched_d)) + ') for opponents averaging '
+        + sg(n(r.opp_net)) + ' net over ' + f0(n(r.adj_games)) + ' D1 games, and venues. Before adjustment: ' + sg(n(r.bpr_raw)) + '.');
     lolli($('pp-chart'), SK.map(([label, k, fm]) => ({ label, value: Number.isNaN(n(r[k])) ? '—' : fm(n(r[k])), p: n(r[pk(k)]) })));
   }
 
@@ -144,7 +185,7 @@
   }
 
   function drawPlayers() {
-    const st = dash.data('players'); const tbody = document.querySelector('#players-table tbody');
+    const st = playersData(); const tbody = document.querySelector('#players-table tbody');
     if (st.status !== 'ok') return;
     const q = $('pq').value.trim().toLowerCase(), g = $('pgrp').value, qual = $('pqual').checked;
     setText('pl-blend', blendNote(st.data));
@@ -185,7 +226,7 @@
     lolli($('tp-dchart'), DEF.map(([label, k]) => ({ label, value: f1(n(r[k])), p: sty(k) ? NaN : n(r[k + '_p']) })));
     setText('tp-blend', blendNote(st.data) + ' Adjusted ratings and tempo are the daily model\'s current numbers.');
     setText('tp-games', f0(n(r.games_now)) + (n(r.games_now) === 1 ? ' game' : ' games'));
-    const ps = dash.data('players');
+    const ps = playersData();
     if (ps.status === 'ok') rowsTable(document.querySelector('#team-players tbody'), ps.data.filter(p => p.team === r.team).sort((a, b) => n(b.mins_now) - n(a.mins_now) || n(b.mins_last) - n(a.mins_last)), 'athlete_id',
       [[p => p.name, 'l team'], [p => (p.team_prev === r.team ? 'returning' : p.team_prev ? 'from ' + p.team_prev : 'new'), 'l'], [p => f0(n(p.mins_now)), 'hide-narrow'], [p => sg(n(p.bpr))], [p => sg(n(p.bpr_o)), 'hide-narrow'], [p => sg(n(p.bpr_d)), 'hide-narrow'], [p => p.grade]],
       (p) => { curPlayer = p.athlete_id; setTab('players'); $('player-profile').scrollIntoView({ block: 'start' }); });

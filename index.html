@@ -312,6 +312,7 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
       <div class="tile gcard"><div class="label">Offense</div><div class="big"><span class="grade" id="pp-go">—</span> <span id="pp-bpro" data-source="players" data-field="bpr_o">—</span></div><div class="sub" id="pp-bpro-p">—</div></div>
       <div class="tile gcard"><div class="label">Defense</div><div class="big"><span class="grade" id="pp-gd">—</span> <span id="pp-bprd" data-source="players" data-field="bpr_d">—</span></div><div class="sub" id="pp-bprd-p">—</div></div>
     </div>
+    <p class="note" id="pp-sched" style="margin-top:0">—</p>
     <div class="tiles minis">
       <div class="tile"><div class="label">Scoring volume (pts / 100)</div><div class="mid"><span class="grade sm" id="pp-g1">—</span> <span id="pp-pts" data-source="players" data-field="pts100">—</span></div></div>
       <div class="tile"><div class="label">Rebounding (reb / 100)</div><div class="mid"><span class="grade sm" id="pp-g2">—</span> <span id="pp-reb" data-source="players" data-field="reb100">—</span></div></div>
@@ -343,7 +344,7 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
 
     <h3 class="sub-h">Skill grades</h3>
     <div id="pp-chart" class="lolli" data-source="players"></div>
-    <p class="note">Rates are per 100 possessions he was on the floor, pulled toward his position's average when the sample is small; shooting percentages likewise. Percentiles compare with D1 players who logged 200+ minutes, counting the 2025-26 weight (shooting: 40+ 3PA, 50+ 2PA, 30+ FTA). BPR = box-score value plus court impact, in points per 100 possessions a player adds to his lineup vs an average D1 player; a lineup's five BPRs add up to roughly its net rating.</p>
+    <p class="note">Rates are per 100 possessions he was on the floor, pulled toward his position's average when the sample is small; shooting percentages likewise. Percentiles compare with D1 players who logged 200+ minutes, counting the 2025-26 weight (shooting: 40+ 3PA, 50+ 2PA, 30+ FTA). BPR = box-score value plus court impact, in points per 100 possessions a player adds to his lineup vs an average D1 player; a lineup's five BPRs add up to roughly its net rating. BPR, its offense/defense split and their grades are schedule-adjusted: the box-score half is corrected for the defenses and offenses he has faced (today's ratings) and home/road, by how much those move a player's box numbers game to game (court impact already accounts for opponents). The skill rates below are his raw per-100 numbers.</p>
   </section>
 
   <section class="card" data-tab="players" hidden>
