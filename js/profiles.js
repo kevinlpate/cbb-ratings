@@ -53,6 +53,9 @@
   // (court impact is already opponent-adjusted); percentiles and grades are then recomputed the same way:
   // qualified players ranked among qualified players (overall and within position group), others placed against them.
   let pdCache = { src: null, adj: null, out: null };
+  // skill rates that passed the same held-out test (usage and shooting percentages did not, and stay raw)
+  const RATES = ['pts100', 'reb100', 'play100', 'oreb100', 'dreb100', 'ast100', 'tov100', 'stl100', 'blk100', 'pf100'];
+  const LOWER_BETTER = new Set(['tov100', 'pf100']);
   function playersData() {
     const st = dash.data('players'); if (st.status !== 'ok') return st;
     const A = dash.data('player_adj_2027');
@@ -62,23 +65,27 @@
     const rows = st.data.map(r => {
       const a = by[String(r.athlete_id)] || {}; const ao = n(a.adj_o) || 0, ad = n(a.adj_d) || 0;
       const o = n(r.bpr_o) + ao, d = n(r.bpr_d) + ad;
-      return Object.assign({}, r, { bpr_raw: n(r.bpr), bpr_o: o, bpr_d: d, bpr: o + d, sched: ao + ad, sched_o: ao, sched_d: ad,
+      const out = Object.assign({}, r, { bpr_raw: n(r.bpr), bpr_o: o, bpr_d: d, bpr: o + d, sched: ao + ad, sched_o: ao, sched_d: ad,
         opp_net: n(a.opp_net), adj_games: n(a.games) });
+      RATES.forEach(k => { out[k + '_raw'] = n(r[k]); out[k] = n(r[k]) + (n(a['adj_' + k]) || 0); });
+      return out;
     });
-    const pct = (keyf, groupf) => {
+    const pct = (keyf, groupf, desc) => {
       const groups = {};
       rows.forEach(r => { if (String(r.qualified) === 'True' && !Number.isNaN(keyf(r))) (groups[groupf(r)] = groups[groupf(r)] || []).push(keyf(r)); });
       Object.values(groups).forEach(v => v.sort((x, y) => x - y));
       return (r) => {
         const v = keyf(r), arr = groups[groupf(r)]; if (Number.isNaN(v) || !arr || !arr.length) return NaN;
         const lo = d3.bisectLeft(arr, v), hi = d3.bisectRight(arr, v);
-        return Math.round(100 * (String(r.qualified) === 'True' ? (lo + hi + 1) / 2 : hi) / arr.length);
+        const p = 100 * (String(r.qualified) === 'True' ? (lo + hi + 1) / 2 : hi) / arr.length;
+        return Math.round(desc ? Math.min(100, 100 - p + 100 / arr.length) : p);
       };
     };
     const P = {};
-    ['bpr', 'bpr_o', 'bpr_d'].forEach(k => { P[k] = [pct(r => r[k], () => 'all'), pct(r => r[k], r => r.group)]; });
+    const KEYS = ['bpr', 'bpr_o', 'bpr_d', ...RATES];
+    KEYS.forEach(k => { const dsc = LOWER_BETTER.has(k); P[k] = [pct(r => r[k], () => 'all', dsc), pct(r => r[k], r => r.group, dsc)]; });
     rows.forEach(r => {
-      const v = {}; ['bpr', 'bpr_o', 'bpr_d'].forEach(k => { v[k + '_p'] = P[k][0](r); v[k + '_pg'] = P[k][1](r); });
+      const v = {}; KEYS.forEach(k => { v[k + '_p'] = P[k][0](r); v[k + '_pg'] = P[k][1](r); });
       Object.assign(r, v); r.grade = grade(r.bpr_p); r.grade_o = grade(r.bpr_o_p); r.grade_d = grade(r.bpr_d_p);
     });
     pdCache = { src: st.data, adj: A.data, out: { status: 'ok', data: rows, adjusted: true } };
