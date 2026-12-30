@@ -1,77 +1,10 @@
 game_id,day,time_et,game,favorite,win_prob,margin
-401911388,Mon Dec 28,5:00 PM,Charleston Southern Buccaneers at Old Dominion Monarchs,Old Dominion Monarchs,88%,12.3
-401911400,Mon Dec 28,7:00 PM,Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats,Kentucky Wildcats,>99%,30.8
-401921041,Mon Dec 28,7:00 PM,Jackson State Tigers at Ole Miss Rebels,Ole Miss Rebels,>99%,32.5
-401917946,Mon Dec 28,7:30 PM,Stetson Hatters at Central Arkansas Bears,Central Arkansas Bears,87%,12.1
-401906799,Mon Dec 28,7:30 PM,Campbell Fighting Camels at Mississippi State Bulldogs,Mississippi State Bulldogs,95%,17.0
-401921138,Mon Dec 28,7:30 PM,Mississippi Valley State Delta Devils at Texas Tech Red Raiders,Texas Tech Red Raiders,>99%,38.5
-401922258,Mon Dec 28,8:00 PM,West Florida Argonauts at Tarleton State Texans,Tarleton State Texans,75%,7.0
-401921814,Mon Dec 28,8:00 PM,Washington State Cougars at LSU Tigers,LSU Tigers,96%,18.7
-401906814,Mon Dec 28,8:00 PM,UL Monroe Warhawks at Oklahoma Sooners,Oklahoma Sooners,>99%,28.2
-401909749,Mon Dec 28,9:00 PM,Incarnate Word Cardinals at Arizona Wildcats,Arizona Wildcats,>99%,35.8
-401924726,Mon Dec 28,10:00 PM,Cornell Big Red at Washington Huskies,Washington Huskies,90%,13.7
-401918095,Tue Dec 29,12:00 PM,Virginia Cavaliers at Clemson Tigers,Virginia Cavaliers,79%,8.4
-401920361,Tue Dec 29,2:00 PM,Harvard Crimson at Bryant Bulldogs,Harvard Crimson,54%,1.0
-401919855,Tue Dec 29,2:00 PM,Stonehill Skyhawks at Dartmouth Big Green,Dartmouth Big Green,77%,7.9
-401919046,Tue Dec 29,2:00 PM,Houston Christian Huskies at Oklahoma State Cowboys,Oklahoma State Cowboys,98%,22.2
-401925102,Tue Dec 29,2:00 PM,Texas A&M-Corpus Christi Islanders at Houston Cougars,Houston Cougars,>99%,30.9
-401921752,Tue Dec 29,5:00 PM,Bethune-Cookman Wildcats at Cincinnati Bearcats,Cincinnati Bearcats,98%,22.5
-401918093,Tue Dec 29,6:00 PM,Syracuse Orange at Florida State Seminoles,Syracuse Orange,54%,1.1
-401921092,Tue Dec 29,6:00 PM,Coppin State Eagles at UMBC Retrievers,UMBC Retrievers,74%,6.8
-401911318,Tue Dec 29,6:00 PM,Maine Black Bears at Brown Bears,Brown Bears,79%,8.5
-401921824,Tue Dec 29,6:00 PM,South Carolina State Bulldogs at South Carolina Gamecocks,South Carolina Gamecocks,99%,24.5
-401926137,Tue Dec 29,6:00 PM,Delaware State Hornets at Rutgers Scarlet Knights,Rutgers Scarlet Knights,>99%,27.7
-401906778,Tue Dec 29,6:00 PM,Long Island University Sharks at Florida Gators,Florida Gators,>99%,39.4
-401923321,Tue Dec 29,6:30 PM,Columbia Lions at UAlbany Great Danes,Columbia Lions,78%,8.0
-401916302,Tue Dec 29,6:30 PM,Radford Highlanders at Maryland Terrapins,Maryland Terrapins,98%,21.1
-401924767,Tue Dec 29,7:00 PM,Siena Saints at Fairfield Stags,Siena Saints,51%,0.2
-401920929,Tue Dec 29,7:00 PM,Marist Red Foxes at Mount St. Mary's Mountaineers,Marist Red Foxes,62%,3.3
-401911067,Tue Dec 29,7:00 PM,Akron Zips at Massachusetts Minutemen,Akron Zips,64%,3.8
-401921196,Tue Dec 29,7:00 PM,Iona Gaels at Merrimack Warriors,Merrimack Warriors,64%,3.9
-401924864,Tue Dec 29,7:00 PM,Quinnipiac Bobcats at Rider Broncs,Quinnipiac Bobcats,64%,3.9
-401922521,Tue Dec 29,7:00 PM,Drake Bulldogs at Indiana State Sycamores,Drake Bulldogs,67%,4.8
-401922524,Tue Dec 29,7:00 PM,Northern Iowa Panthers at Belmont Bruins,Belmont Bruins,73%,6.3
-401906790,Tue Dec 29,7:00 PM,North Florida Ospreys at Georgia Bulldogs,Georgia Bulldogs,>99%,26.1
-401928839,Tue Dec 29,7:00 PM,Fairleigh Dickinson Knights at Villanova Wildcats,Villanova Wildcats,>99%,27.1
-401913534,Tue Dec 29,7:00 PM,Seattle U Redhawks at Illinois Fighting Illini,Illinois Fighting Illini,>99%,28.5
-401906859,Tue Dec 29,7:00 PM,Norfolk State Spartans at Tennessee Volunteers,Tennessee Volunteers,>99%,30.7
-401909758,Tue Dec 29,7:00 PM,Mississippi Valley State Delta Devils at Baylor Bears,Baylor Bears,>99%,35.7
-401925082,Tue Dec 29,7:30 PM,Northwestern State Demons at Stephen F. Austin Lumberjacks,Stephen F. Austin Lumberjacks,78%,8.3
-401922522,Tue Dec 29,8:00 PM,Illinois State Redbirds at Evansville Purple Aces,Illinois State Redbirds,68%,4.9
-401918094,Tue Dec 29,8:00 PM,NC State Wolfpack at Miami Hurricanes,Miami Hurricanes,83%,10.0
-401922523,Tue Dec 29,8:00 PM,UIC Flames at Murray State Racers,Murray State Racers,88%,12.6
-401919743,Tue Dec 29,8:00 PM,Chicago State Cougars at Northwestern Wildcats,Northwestern Wildcats,94%,16.1
-401909770,Tue Dec 29,8:00 PM,Denver Pioneers at Colorado Buffaloes,Colorado Buffaloes,94%,16.1
-401909806,Tue Dec 29,8:00 PM,Omaha Mavericks at Kansas State Wildcats,Kansas State Wildcats,96%,17.9
-401916312,Tue Dec 29,8:00 PM,UTSA Roadrunners at Minnesota Golden Gophers,Minnesota Golden Gophers,98%,21.3
-401925111,Tue Dec 29,8:00 PM,UT Rio Grande Valley Vaqueros at Arkansas Razorbacks,Arkansas Razorbacks,98%,22.3
-401919055,Tue Dec 29,8:00 PM,Oral Roberts Golden Eagles at TCU Horned Frogs,TCU Horned Frogs,99%,23.0
-401921190,Tue Dec 29,8:00 PM,Pennsylvania Quakers at Michigan State Spartans,Michigan State Spartans,99%,24.3
-401920815,Tue Dec 29,8:00 PM,Prairie View A&M Panthers at Texas A&M Aggies,Texas A&M Aggies,>99%,33.1
-401906875,Tue Dec 29,8:00 PM,East Texas A&M Lions at Texas Longhorns,Texas Longhorns,>99%,38.4
-401921830,Tue Dec 29,8:00 PM,Alcorn State Braves at Vanderbilt Commodores,Vanderbilt Commodores,>99%,47.9
-401909795,Tue Dec 29,8:00 PM,New Orleans Privateers at Kansas Jayhawks,Kansas Jayhawks,>99%,37.5
-401909782,Tue Dec 29,8:00 PM,New Hampshire Wildcats at Iowa State Cyclones,Iowa State Cyclones,>99%,35.3
-401920731,Tue Dec 29,8:30 PM,South Dakota Coyotes at Iowa Hawkeyes,Iowa Hawkeyes,>99%,24.9
-401920805,Tue Dec 29,8:30 PM,Morgan State Bears at Auburn Tigers,Auburn Tigers,>99%,40.0
-401922525,Tue Dec 29,9:00 PM,Valparaiso Beacons at Bradley Braves,Valparaiso Beacons,70%,5.6
-401929183,Tue Dec 29,9:00 PM,Fresno State Bulldogs at UC Irvine Anteaters,UC Irvine Anteaters,87%,12.1
-401920958,Tue Dec 29,9:00 PM,Southern Illinois Salukis at Arizona State Sun Devils,Arizona State Sun Devils,93%,15.9
-401925019,Tue Dec 29,9:00 PM,Lamar Cardinals at Boise State Broncos,Boise State Broncos,96%,18.9
-401917592,Tue Dec 29,9:00 PM,Pacific Tigers at Utah State Aggies,Utah State Aggies,99%,23.2
-401917594,Tue Dec 29,10:00 PM,Pepperdine Waves at Loyola Marymount Lions,Loyola Marymount Lions,56%,1.5
-401921070,Tue Dec 29,10:00 PM,Yale Bulldogs at San Francisco Dons,San Francisco Dons,71%,5.8
-401926140,Tue Dec 29,10:00 PM,San Diego State Aztecs at UCLA Bruins,UCLA Bruins,77%,7.9
-401911344,Tue Dec 29,10:00 PM,Air Force Falcons at Utah Utes,Utah Utes,90%,13.6
-401917591,Tue Dec 29,10:00 PM,Princeton Tigers at Saint Mary's Gaels,Saint Mary's Gaels,92%,14.6
-401911464,Tue Dec 29,10:00 PM,South Dakota State Jackrabbits at Nevada Wolf Pack,Nevada Wolf Pack,95%,17.6
-401906768,Tue Dec 29,10:00 PM,Samford Bulldogs at Alabama Crimson Tide,Alabama Crimson Tide,>99%,25.2
-401925736,Wed Dec 30,12:00 PM,Toledo Rockets at Michigan Wolverines,Michigan Wolverines,98%,21.4
-401911837,Wed Dec 30,1:00 PM,Chattanooga Mocs at Western Carolina Catamounts,Western Carolina Catamounts,60%,2.8
-401921291,Wed Dec 30,2:00 PM,Army Black Knights at Holy Cross Crusaders,Army Black Knights,56%,1.6
-401927750,Wed Dec 30,2:00 PM,Temple Owls at Rice Owls,Temple Owls,57%,1.9
+401925736,Wed Dec 30,12:00 PM,Toledo Rockets at Michigan Wolverines,Michigan Wolverines,98%,21.3
+401911837,Wed Dec 30,1:00 PM,Chattanooga Mocs at Western Carolina Catamounts,Western Carolina Catamounts,61%,2.8
+401921291,Wed Dec 30,2:00 PM,Army Black Knights at Holy Cross Crusaders,Army Black Knights,56%,1.5
+401927750,Wed Dec 30,2:00 PM,Temple Owls at Rice Owls,Temple Owls,57%,1.8
 401918097,Wed Dec 30,2:00 PM,Stanford Cardinal at Notre Dame Fighting Irish,Notre Dame Fighting Irish,73%,6.4
-401921271,Wed Dec 30,2:00 PM,Boston University Terriers at Loyola Maryland Greyhounds,Boston University Terriers,84%,10.3
+401921271,Wed Dec 30,2:00 PM,Boston University Terriers at Loyola Maryland Greyhounds,Boston University Terriers,84%,10.4
 401926066,Wed Dec 30,2:00 PM,New Haven Chargers at Nebraska Cornhuskers,Nebraska Cornhuskers,>99%,37.6
 401921248,Wed Dec 30,4:00 PM,Lafayette Leopards at Navy Midshipmen,Navy Midshipmen,51%,0.3
 401920580,Wed Dec 30,4:00 PM,Seton Hall Pirates at DePaul Blue Demons,DePaul Blue Demons,66%,4.5
@@ -81,245 +14,301 @@ game_id,day,time_et,game,favorite,win_prob,margin
 401911835,Wed Dec 30,6:00 PM,East Tennessee State Buccaneers at Mercer Bears,East Tennessee State Buccaneers,51%,0.2
 401919216,Wed Dec 30,6:00 PM,Northern Illinois Huskies at Youngstown State Penguins,Northern Illinois Huskies,57%,1.8
 401920581,Wed Dec 30,6:00 PM,St. John's Red Storm at Providence Friars,St. John's Red Storm,58%,2.1
+401911067,Wed Dec 30,6:00 PM,Akron Zips at Massachusetts Minutemen,Akron Zips,64%,3.8
 401921892,Wed Dec 30,6:00 PM,USC Trojans at Purdue Boilermakers,Purdue Boilermakers,68%,4.9
-401911838,Wed Dec 30,6:00 PM,Tennessee Tech Golden Eagles at Wofford Terriers,Tennessee Tech Golden Eagles,73%,6.5
+401911838,Wed Dec 30,6:00 PM,Tennessee Tech Golden Eagles at Wofford Terriers,Tennessee Tech Golden Eagles,73%,6.4
 401911836,Wed Dec 30,6:00 PM,Furman Paladins at VMI Keydets,Furman Paladins,80%,9.0
-401919214,Wed Dec 30,7:00 PM,Green Bay Phoenix at Oakland Golden Grizzlies,Oakland Golden Grizzlies,55%,1.2
-401919215,Wed Dec 30,7:00 PM,Milwaukee Panthers at Detroit Mercy Titans,Milwaukee Panthers,56%,1.5
-401919219,Wed Dec 30,7:00 PM,Robert Morris Colonials at Purdue Fort Wayne Mastodons,Purdue Fort Wayne Mastodons,57%,1.9
-401927334,Wed Dec 30,7:00 PM,Davidson Wildcats at Duquesne Dukes,Davidson Wildcats,61%,2.8
-401927337,Wed Dec 30,7:00 PM,Rhode Island Rams at Saint Joseph's Hawks,Saint Joseph's Hawks,66%,4.4
-401920780,Wed Dec 30,7:00 PM,Colgate Raiders at Bucknell Bison,Colgate Raiders,66%,4.4
+401919214,Wed Dec 30,7:00 PM,Green Bay Phoenix at Oakland Golden Grizzlies,Oakland Golden Grizzlies,54%,1.1
+401919215,Wed Dec 30,7:00 PM,Milwaukee Panthers at Detroit Mercy Titans,Milwaukee Panthers,55%,1.4
+401919219,Wed Dec 30,7:00 PM,Robert Morris Colonials at Purdue Fort Wayne Mastodons,Purdue Fort Wayne Mastodons,57%,2.0
+401927334,Wed Dec 30,7:00 PM,Davidson Wildcats at Duquesne Dukes,Davidson Wildcats,65%,4.1
+401927337,Wed Dec 30,7:00 PM,Rhode Island Rams at Saint Joseph's Hawks,Saint Joseph's Hawks,66%,4.3
+401920780,Wed Dec 30,7:00 PM,Colgate Raiders at Bucknell Bison,Colgate Raiders,66%,4.5
 401919217,Wed Dec 30,7:00 PM,IU Indianapolis Jaguars at Northern Kentucky Norse,Northern Kentucky Norse,66%,4.5
 401927339,Wed Dec 30,7:00 PM,Saint Louis Billikens at Fordham Rams,Saint Louis Billikens,74%,6.8
-401911834,Wed Dec 30,7:00 PM,The Citadel Bulldogs at UNC Greensboro Spartans,UNC Greensboro Spartans,74%,6.8
+401911834,Wed Dec 30,7:00 PM,The Citadel Bulldogs at UNC Greensboro Spartans,UNC Greensboro Spartans,74%,6.9
 401927338,Wed Dec 30,7:00 PM,Richmond Spiders at George Mason Patriots,George Mason Patriots,78%,8.2
 401927336,Wed Dec 30,7:00 PM,La Salle Explorers at Dayton Flyers,Dayton Flyers,88%,12.3
 401919218,Wed Dec 30,7:00 PM,Wright State Raiders at Cleveland State Vikings,Wright State Raiders,89%,12.8
 401927748,Wed Dec 30,7:30 PM,Tulane Green Wave at UAB Blazers,UAB Blazers,59%,2.4
-401918098,Wed Dec 30,7:30 PM,Duke Blue Devils at Georgia Tech Yellow Jackets,Duke Blue Devils,99%,23.7
-401918099,Wed Dec 30,8:00 PM,Louisville Cardinals at Virginia Tech Hokies,Virginia Tech Hokies,52%,0.6
-401920579,Wed Dec 30,8:00 PM,Xavier Musketeers at Georgetown Hoyas,Xavier Musketeers,56%,1.6
+401918098,Wed Dec 30,7:30 PM,Duke Blue Devils at Georgia Tech Yellow Jackets,Duke Blue Devils,99%,23.6
+401918099,Wed Dec 30,8:00 PM,Louisville Cardinals at Virginia Tech Hokies,Virginia Tech Hokies,53%,0.7
+401920579,Wed Dec 30,8:00 PM,Xavier Musketeers at Georgetown Hoyas,Xavier Musketeers,57%,1.7
 401927751,Wed Dec 30,8:00 PM,South Florida Bulls at Tulsa Golden Hurricane,Tulsa Golden Hurricane,59%,2.3
 401927335,Wed Dec 30,8:00 PM,George Washington Revolutionaries at Loyola Chicago Ramblers,George Washington Revolutionaries,65%,4.1
-401922245,Wed Dec 30,8:00 PM,Stetson Hatters at Little Rock Trojans,Little Rock Trojans,73%,6.5
-401927340,Wed Dec 30,8:00 PM,VCU Rams at St. Bonaventure Bonnies,VCU Rams,81%,9.4
-401920899,Wed Dec 30,8:00 PM,Colorado State Rams at Wisconsin Badgers,Wisconsin Badgers,84%,10.6
+401922245,Wed Dec 30,8:00 PM,Stetson Hatters at Little Rock Trojans,Little Rock Trojans,74%,6.8
+401927340,Wed Dec 30,8:00 PM,VCU Rams at St. Bonaventure Bonnies,VCU Rams,76%,7.5
+401920899,Wed Dec 30,8:00 PM,Colorado State Rams at Wisconsin Badgers,Wisconsin Badgers,84%,10.7
 401911563,Wed Dec 30,9:00 PM,Lindenwood Lions at SIU Edwardsville Cougars,SIU Edwardsville Cougars,71%,5.9
-401911577,Wed Dec 30,9:00 PM,Morehead State Eagles at UT Martin Skyhawks,UT Martin Skyhawks,85%,10.8
+401911577,Wed Dec 30,9:00 PM,Morehead State Eagles at UT Martin Skyhawks,UT Martin Skyhawks,85%,10.9
 401927749,Wed Dec 30,9:30 PM,East Carolina Pirates at Memphis Tigers,Memphis Tigers,97%,20.2
 401911960,Thu Dec 31,1:00 PM,Southern Miss Golden Eagles at Georgia State Panthers,Georgia State Panthers,76%,7.3
 401905212,Thu Dec 31,1:00 PM,Monmouth Hawks at Stony Brook Seawolves,Stony Brook Seawolves,78%,8.1
 401911957,Thu Dec 31,1:00 PM,Troy Trojans at App State Mountaineers,App State Mountaineers,81%,9.1
 401921113,Thu Dec 31,2:00 PM,North Alabama Lions at Bellarmine Knights,Bellarmine Knights,61%,3.0
-401917947,Thu Dec 31,2:00 PM,Florida Gulf Coast Eagles at Central Arkansas Bears,Central Arkansas Bears,69%,5.4
-401905214,Thu Dec 31,2:00 PM,North Carolina A&T Aggies at Elon Phoenix,Elon Phoenix,75%,7.0
-401905213,Thu Dec 31,2:00 PM,Drexel Dragons at William & Mary Tribe,William & Mary Tribe,77%,7.8
-401911961,Thu Dec 31,2:00 PM,Arkansas State Red Wolves at James Madison Dukes,James Madison Dukes,78%,8.2
-401917960,Thu Dec 31,2:00 PM,Austin Peay Governors at Queens University Royals,Queens University Royals,79%,8.4
-401905215,Thu Dec 31,2:00 PM,Campbell Fighting Camels at UNC Wilmington Seahawks,UNC Wilmington Seahawks,82%,9.7
-401911963,Thu Dec 31,2:00 PM,UL Monroe Warhawks at Old Dominion Monarchs,Old Dominion Monarchs,94%,16.3
+401917947,Thu Dec 31,2:00 PM,Florida Gulf Coast Eagles at Central Arkansas Bears,Central Arkansas Bears,71%,5.8
+401905215,Thu Dec 31,2:00 PM,Campbell Fighting Camels at UNC Wilmington Seahawks,UNC Wilmington Seahawks,73%,6.6
+401917960,Thu Dec 31,2:00 PM,Austin Peay Governors at Queens University Royals,Queens University Royals,74%,6.9
+401905214,Thu Dec 31,2:00 PM,North Carolina A&T Aggies at Elon Phoenix,Elon Phoenix,75%,7.1
+401911961,Thu Dec 31,2:00 PM,Arkansas State Red Wolves at James Madison Dukes,James Madison Dukes,76%,7.6
+401905213,Thu Dec 31,2:00 PM,Drexel Dragons at William & Mary Tribe,William & Mary Tribe,77%,7.9
+401911963,Thu Dec 31,2:00 PM,UL Monroe Warhawks at Old Dominion Monarchs,Old Dominion Monarchs,93%,15.5
 401911958,Thu Dec 31,3:00 PM,Louisiana Tech Bulldogs at Coastal Carolina Chanticleers,Coastal Carolina Chanticleers,50%,0.1
 401911959,Thu Dec 31,3:00 PM,Louisiana Ragin' Cajuns at Georgia Southern Eagles,Louisiana Ragin' Cajuns,53%,0.9
 401920885,Thu Dec 31,3:00 PM,Jacksonville Dolphins at UT Arlington Mavericks,UT Arlington Mavericks,68%,5.0
-401917911,Thu Dec 31,3:00 PM,West Georgia Wolves at Lipscomb Bisons,Lipscomb Bisons,76%,7.4
-401905606,Thu Dec 31,3:30 PM,Missouri State Bears at Sam Houston Bearkats,Sam Houston Bearkats,96%,18.8
+401917911,Thu Dec 31,3:00 PM,West Georgia Wolves at Lipscomb Bisons,Lipscomb Bisons,76%,7.3
+401905606,Thu Dec 31,3:30 PM,Missouri State Bears at Sam Houston Bearkats,Sam Houston Bearkats,96%,18.7
 401917391,Thu Dec 31,4:00 PM,Cal State Northridge Matadors at Sacramento State Hornets,Cal State Northridge Matadors,51%,0.2
-401922259,Thu Dec 31,4:00 PM,Eastern Kentucky Colonels at West Florida Argonauts,West Florida Argonauts,54%,1.0
+401922259,Thu Dec 31,4:00 PM,Eastern Kentucky Colonels at West Florida Argonauts,West Florida Argonauts,55%,1.3
 401913430,Thu Dec 31,4:00 PM,Northern Arizona Lumberjacks at Weber State Wildcats,Northern Arizona Lumberjacks,62%,3.1
 401905603,Thu Dec 31,4:00 PM,Florida International Panthers at New Mexico State Aggies,New Mexico State Aggies,62%,3.2
-401917390,Thu Dec 31,4:00 PM,Cal State Bakersfield Roadrunners at Utah Valley Wolverines,Utah Valley Wolverines,67%,4.5
-401917975,Thu Dec 31,4:00 PM,North Florida Ospreys at Abilene Christian Wildcats,Abilene Christian Wildcats,73%,6.3
-401905211,Thu Dec 31,4:00 PM,Northeastern Huskies at Charleston Cougars,Charleston Cougars,80%,8.9
-401913429,Thu Dec 31,4:00 PM,Portland State Vikings at Montana State Bobcats,Montana State Bobcats,81%,9.1
+401917390,Thu Dec 31,4:00 PM,Cal State Bakersfield Roadrunners at Utah Valley Wolverines,Utah Valley Wolverines,66%,4.5
+401917975,Thu Dec 31,4:00 PM,North Florida Ospreys at Abilene Christian Wildcats,Abilene Christian Wildcats,75%,7.2
+401905211,Thu Dec 31,4:00 PM,Northeastern Huskies at Charleston Cougars,Charleston Cougars,80%,8.8
+401913429,Thu Dec 31,4:00 PM,Portland State Vikings at Montana State Bobcats,Montana State Bobcats,80%,9.0
 401911962,Thu Dec 31,4:00 PM,South Alabama Jaguars at Marshall Thundering Herd,Marshall Thundering Herd,83%,9.9
 401911547,Thu Dec 31,4:30 PM,Southeast Missouri State Redhawks at Eastern Illinois Panthers,Southeast Missouri State Redhawks,69%,5.2
 401905604,Thu Dec 31,5:00 PM,Middle Tennessee Blue Raiders at Jacksonville State Gamecocks,Jacksonville State Gamecocks,51%,0.2
-401917386,Thu Dec 31,5:00 PM,Cal Poly Mustangs at UC Riverside Highlanders,UC Riverside Highlanders,55%,1.2
+401917386,Thu Dec 31,5:00 PM,Cal Poly Mustangs at UC Riverside Highlanders,UC Riverside Highlanders,55%,1.3
 401920582,Thu Dec 31,5:00 PM,Marquette Golden Eagles at Creighton Bluejays,Creighton Bluejays,59%,2.5
-401913426,Thu Dec 31,5:00 PM,Southern Utah Thunderbirds at Eastern Washington Eagles,Eastern Washington Eagles,74%,6.8
-401917387,Thu Dec 31,5:00 PM,UC San Diego Tritons at Cal State Fullerton Titans,Cal State Fullerton Titans,76%,7.5
-401927752,Thu Dec 31,6:00 PM,Charlotte 49ers at Florida Atlantic Owls,Charlotte 49ers,52%,0.5
-401905605,Thu Dec 31,6:00 PM,Western Kentucky Hilltoppers at Kennesaw State Owls,Kennesaw State Owls,53%,0.8
+401913426,Thu Dec 31,5:00 PM,Southern Utah Thunderbirds at Eastern Washington Eagles,Eastern Washington Eagles,74%,6.7
+401917387,Thu Dec 31,5:00 PM,UC San Diego Tritons at Cal State Fullerton Titans,Cal State Fullerton Titans,76%,7.4
+401927752,Thu Dec 31,6:00 PM,Charlotte 49ers at Florida Atlantic Owls,Charlotte 49ers,56%,1.7
+401905605,Thu Dec 31,6:00 PM,Western Kentucky Hilltoppers at Kennesaw State Owls,Kennesaw State Owls,62%,3.2
 401913428,Thu Dec 31,6:00 PM,Northern Colorado Bears at Montana Grizzlies,Montana Grizzlies,64%,3.7
-401917388,Thu Dec 31,6:00 PM,UC Irvine Anteaters at Long Beach State Beach,UC Irvine Anteaters,78%,8.1
-401920583,Thu Dec 31,7:00 PM,UConn Huskies at Butler Bulldogs,UConn Huskies,81%,9.2
-401913427,Thu Dec 31,8:00 PM,Utah Tech Trailblazers at Idaho Vandals,Idaho Vandals,75%,7.1
+401917388,Thu Dec 31,6:00 PM,UC Irvine Anteaters at Long Beach State Beach,UC Irvine Anteaters,81%,9.4
+401920583,Thu Dec 31,7:00 PM,UConn Huskies at Butler Bulldogs,UConn Huskies,81%,9.1
 401927753,Thu Dec 31,8:00 PM,North Texas Mean Green at Wichita State Shockers,Wichita State Shockers,80%,8.9
-401924727,Thu Dec 31,8:00 PM,Cornell Big Red at Gonzaga Bulldogs,Gonzaga Bulldogs,>99%,27.9
-401911711,Thu Dec 31,8:30 PM,Tennessee State Tigers at Southern Indiana Screaming Eagles,Tennessee State Tigers,75%,7.1
+401924727,Thu Dec 31,8:00 PM,Cornell Big Red at Gonzaga Bulldogs,Gonzaga Bulldogs,>99%,28.4
+401911711,Thu Dec 31,8:30 PM,Tennessee State Tigers at Southern Indiana Screaming Eagles,Tennessee State Tigers,75%,7.3
+401913427,Thu Dec 31,9:00 PM,Utah Tech Trailblazers at Idaho Vandals,Idaho Vandals,75%,7.1
 401917389,Thu Dec 31,9:00 PM,UC Santa Barbara Gauchos at California Baptist Lancers,UC Santa Barbara Gauchos,85%,10.9
-401924034,Fri Jan 1,2:00 PM,UNC Asheville Bulldogs at South Carolina Upstate Spartans,UNC Asheville Bulldogs,53%,0.8
-401924783,Fri Jan 1,2:00 PM,Merrimack Warriors at Manhattan Jaspers,Merrimack Warriors,63%,3.5
-401924865,Fri Jan 1,2:00 PM,Saint Peter's Peacocks at Quinnipiac Bobcats,Quinnipiac Bobcats,64%,3.7
+401924034,Fri Jan 1,2:00 PM,UNC Asheville Bulldogs at South Carolina Upstate Spartans,UNC Asheville Bulldogs,50%,0.1
+401924783,Fri Jan 1,2:00 PM,Merrimack Warriors at Manhattan Jaspers,Merrimack Warriors,63%,3.6
+401924865,Fri Jan 1,2:00 PM,Saint Peter's Peacocks at Quinnipiac Bobcats,Quinnipiac Bobcats,65%,4.2
 401924849,Fri Jan 1,2:00 PM,Niagara Purple Eagles at Sacred Heart Pioneers,Sacred Heart Pioneers,66%,4.3
-401924032,Fri Jan 1,2:00 PM,Gardner-Webb Runnin' Bulldogs at Winthrop Eagles,Winthrop Eagles,78%,8.2
-401920284,Fri Jan 1,2:00 PM,Canisius Golden Griffins at Marist Red Foxes,Marist Red Foxes,89%,13.2
+401924032,Fri Jan 1,2:00 PM,Gardner-Webb Runnin' Bulldogs at Winthrop Eagles,Winthrop Eagles,76%,7.5
+401920284,Fri Jan 1,2:00 PM,Canisius Golden Griffins at Marist Red Foxes,Marist Red Foxes,89%,13.0
 401921197,Fri Jan 1,3:00 PM,Iona Gaels at Siena Saints,Siena Saints,73%,6.6
-401924033,Fri Jan 1,4:00 PM,Presbyterian Blue Hose at Radford Highlanders,Radford Highlanders,59%,2.5
-401922526,Fri Jan 1,4:00 PM,Drake Bulldogs at Murray State Racers,Murray State Racers,93%,15.2
-401922527,Fri Jan 1,5:00 PM,UIC Flames at Belmont Bruins,UIC Flames,52%,0.5
-401924031,Fri Jan 1,5:00 PM,Charleston Southern Buccaneers at Longwood Lancers,Longwood Lancers,72%,6.2
-401924768,Fri Jan 1,7:00 PM,Fairfield Stags at Rider Broncs,Fairfield Stags,79%,8.5
-401911422,Sat Jan 2,TBD,Hawai'i Rainbow Warriors at San José State Spartans,San José State Spartans,57%,1.8
-401928364,Sat Jan 2,TBD,Southern Jaguars at Texas Southern Tigers,Texas Southern Tigers,60%,2.8
-401926122,Sat Jan 2,TBD,Grambling Tigers at Prairie View A&M Panthers,Grambling Tigers,61%,3.0
-401925845,Sat Jan 2,TBD,Maryland Eastern Shore Hawks at Morgan State Bears,Morgan State Bears,73%,6.6
-401925929,Sat Jan 2,TBD,South Carolina State Bulldogs at Howard Bison,Howard Bison,85%,11.2
-401925719,Sat Jan 2,TBD,Bethune-Cookman Wildcats at Florida A&M Rattlers,Bethune-Cookman Wildcats,92%,15.2
-401905219,Sat Jan 2,12:00 PM,Towson Tigers at Campbell Fighting Camels,Towson Tigers,51%,0.3
-401902306,Sat Jan 2,12:00 PM,Kentucky Wildcats at Oklahoma Sooners,Oklahoma Sooners,54%,1.0
-401922774,Sat Jan 2,12:00 PM,Texas Tech Red Raiders at Cincinnati Bearcats,Texas Tech Red Raiders,58%,2.1
-401921893,Sat Jan 2,12:00 PM,Ohio State Buckeyes at Iowa Hawkeyes,Iowa Hawkeyes,68%,4.9
-401922769,Sat Jan 2,12:00 PM,Arizona Wildcats at Iowa State Cyclones,Iowa State Cyclones,70%,5.4
-401920585,Sat Jan 2,12:00 PM,Seton Hall Pirates at Xavier Musketeers,Xavier Musketeers,71%,5.9
-401913273,Sat Jan 2,12:00 PM,New Hampshire Wildcats at UMass Lowell River Hawks,UMass Lowell River Hawks,73%,6.4
-401921898,Sat Jan 2,12:00 PM,Rutgers Scarlet Knights at Purdue Boilermakers,Purdue Boilermakers,82%,9.8
-401922772,Sat Jan 2,12:00 PM,Kansas State Wildcats at Baylor Bears,Baylor Bears,92%,14.6
-401918105,Sat Jan 2,12:00 PM,Georgia Tech Yellow Jackets at Syracuse Orange,Syracuse Orange,98%,21.4
-401927217,Sat Jan 2,12:30 PM,Duquesne Dukes at VCU Rams,VCU Rams,92%,14.9
-401919835,Sat Jan 2,1:00 PM,Mercyhurst Lakers at New Haven Chargers,Mercyhurst Lakers,53%,0.8
-401917961,Sat Jan 2,1:00 PM,Austin Peay Governors at West Florida Argonauts,Austin Peay Governors,54%,1.1
+401924033,Fri Jan 1,4:00 PM,Presbyterian Blue Hose at Radford Highlanders,Radford Highlanders,60%,2.7
+401922526,Fri Jan 1,4:00 PM,Drake Bulldogs at Murray State Racers,Murray State Racers,94%,16.7
+401922527,Fri Jan 1,5:00 PM,UIC Flames at Belmont Bruins,UIC Flames,51%,0.3
+401924031,Fri Jan 1,5:00 PM,Charleston Southern Buccaneers at Longwood Lancers,Longwood Lancers,69%,5.4
+401924768,Fri Jan 1,7:00 PM,Fairfield Stags at Rider Broncs,Fairfield Stags,80%,9.0
+401925845,Sat Jan 2,TBD,Maryland Eastern Shore Hawks at Morgan State Bears,Morgan State Bears,74%,6.9
+401922774,Sat Jan 2,12:00 PM,Texas Tech Red Raiders at Cincinnati Bearcats,Texas Tech Red Raiders,52%,0.5
+401905219,Sat Jan 2,12:00 PM,Towson Tigers at Campbell Fighting Camels,Towson Tigers,54%,1.0
+401922769,Sat Jan 2,12:00 PM,Arizona Wildcats at Iowa State Cyclones,Iowa State Cyclones,63%,3.4
+401921893,Sat Jan 2,12:00 PM,Ohio State Buckeyes at Iowa Hawkeyes,Iowa Hawkeyes,69%,5.3
+401920585,Sat Jan 2,12:00 PM,Seton Hall Pirates at Xavier Musketeers,Xavier Musketeers,71%,6.0
+401913273,Sat Jan 2,12:00 PM,New Hampshire Wildcats at UMass Lowell River Hawks,UMass Lowell River Hawks,78%,8.2
+401921898,Sat Jan 2,12:00 PM,Rutgers Scarlet Knights at Purdue Boilermakers,Purdue Boilermakers,80%,8.8
+401922772,Sat Jan 2,12:00 PM,Kansas State Wildcats at Baylor Bears,Baylor Bears,94%,16.6
+401918105,Sat Jan 2,12:00 PM,Georgia Tech Yellow Jackets at Syracuse Orange,Syracuse Orange,98%,21.6
+401927217,Sat Jan 2,12:30 PM,Duquesne Dukes at VCU Rams,VCU Rams,94%,16.2
+401919835,Sat Jan 2,1:00 PM,Mercyhurst Lakers at New Haven Chargers,Mercyhurst Lakers,53%,0.9
 401920781,Sat Jan 2,1:00 PM,Colgate Raiders at Lafayette Leopards,Colgate Raiders,56%,1.7
+401917961,Sat Jan 2,1:00 PM,Austin Peay Governors at West Florida Argonauts,Austin Peay Governors,58%,2.2
 401911967,Sat Jan 2,1:00 PM,Louisiana Ragin' Cajuns at Georgia State Panthers,Georgia State Panthers,67%,4.6
-401913274,Sat Jan 2,1:00 PM,NJIT Highlanders at UMBC Retrievers,UMBC Retrievers,68%,4.9
 401911839,Sat Jan 2,1:00 PM,Chattanooga Mocs at The Citadel Bulldogs,Chattanooga Mocs,70%,5.6
-401902308,Sat Jan 2,1:00 PM,Georgia Bulldogs at Ole Miss Rebels,Ole Miss Rebels,76%,7.6
+401913274,Sat Jan 2,1:00 PM,NJIT Highlanders at UMBC Retrievers,UMBC Retrievers,70%,5.6
 401911964,Sat Jan 2,1:00 PM,South Alabama Jaguars at App State Mountaineers,App State Mountaineers,78%,8.2
-401911843,Sat Jan 2,1:00 PM,VMI Keydets at Western Carolina Catamounts,Western Carolina Catamounts,79%,8.7
-401918104,Sat Jan 2,1:00 PM,Clemson Tigers at NC State Wolfpack,NC State Wolfpack,81%,9.1
-401911965,Sat Jan 2,1:00 PM,UL Monroe Warhawks at Coastal Carolina Chanticleers,Coastal Carolina Chanticleers,86%,11.5
-401922776,Sat Jan 2,1:30 PM,West Virginia Mountaineers at Kansas Jayhawks,Kansas Jayhawks,77%,7.8
-401902309,Sat Jan 2,2:00 PM,Vanderbilt Commodores at Tennessee Volunteers,Vanderbilt Commodores,53%,0.8
-401919596,Sat Jan 2,2:00 PM,Central Connecticut Blue Devils at Chicago State Cougars,Chicago State Cougars,53%,0.8
-401911073,Sat Jan 2,2:00 PM,Ohio Bobcats at Bowling Green Falcons,Ohio Bobcats,54%,1.1
+401911843,Sat Jan 2,1:00 PM,VMI Keydets at Western Carolina Catamounts,Western Carolina Catamounts,79%,8.6
+401902308,Sat Jan 2,1:00 PM,Georgia Bulldogs at Ole Miss Rebels,Ole Miss Rebels,80%,8.8
+401918104,Sat Jan 2,1:00 PM,Clemson Tigers at NC State Wolfpack,NC State Wolfpack,80%,9.0
+401911965,Sat Jan 2,1:00 PM,UL Monroe Warhawks at Coastal Carolina Chanticleers,Coastal Carolina Chanticleers,84%,10.6
+401922776,Sat Jan 2,1:30 PM,West Virginia Mountaineers at Kansas Jayhawks,Kansas Jayhawks,82%,9.5
+401919596,Sat Jan 2,2:00 PM,Central Connecticut Blue Devils at Chicago State Cougars,Chicago State Cougars,52%,0.6
+401911073,Sat Jan 2,2:00 PM,Ohio Bobcats at Bowling Green Falcons,Bowling Green Falcons,55%,1.4
 401911842,Sat Jan 2,2:00 PM,Wofford Terriers at UNC Greensboro Spartans,UNC Greensboro Spartans,56%,1.6
-401922246,Sat Jan 2,2:00 PM,UT Arlington Mavericks at Stetson Hatters,UT Arlington Mavericks,57%,1.8
+401922246,Sat Jan 2,2:00 PM,UT Arlington Mavericks at Stetson Hatters,UT Arlington Mavericks,58%,2.1
 401905218,Sat Jan 2,2:00 PM,Drexel Dragons at Hampton Pirates,Drexel Dragons,58%,2.1
-401919856,Sat Jan 2,2:00 PM,Wagner Seahawks at Stonehill Skyhawks,Stonehill Skyhawks,58%,2.2
-401920584,Sat Jan 2,2:00 PM,Providence Friars at DePaul Blue Demons,DePaul Blue Demons,59%,2.3
-401905217,Sat Jan 2,2:00 PM,Stony Brook Seawolves at Hofstra Pride,Stony Brook Seawolves,59%,2.4
-401919793,Sat Jan 2,2:00 PM,Le Moyne Dolphins at Long Island University Sharks,Long Island University Sharks,60%,2.7
-401921249,Sat Jan 2,2:00 PM,Bucknell Bison at Navy Midshipmen,Navy Midshipmen,61%,2.9
-401922528,Sat Jan 2,2:00 PM,Evansville Purple Aces at Northern Iowa Panthers,Northern Iowa Panthers,62%,3.1
+401919856,Sat Jan 2,2:00 PM,Wagner Seahawks at Stonehill Skyhawks,Stonehill Skyhawks,58%,2.3
+401905217,Sat Jan 2,2:00 PM,Stony Brook Seawolves at Hofstra Pride,Stony Brook Seawolves,59%,2.3
+401920584,Sat Jan 2,2:00 PM,Providence Friars at DePaul Blue Demons,DePaul Blue Demons,59%,2.4
+401919793,Sat Jan 2,2:00 PM,Le Moyne Dolphins at Long Island University Sharks,Long Island University Sharks,60%,2.6
+401921249,Sat Jan 2,2:00 PM,Bucknell Bison at Navy Midshipmen,Navy Midshipmen,61%,3.0
 401921897,Sat Jan 2,2:00 PM,Oregon Ducks at Penn State Nittany Lions,Oregon Ducks,62%,3.2
-401923405,Sat Jan 2,2:00 PM,Boston University Terriers at Lehigh Mountain Hawks,Boston University Terriers,65%,4.0
-401917912,Sat Jan 2,2:00 PM,West Georgia Wolves at Bellarmine Knights,Bellarmine Knights,68%,5.1
-401911970,Sat Jan 2,2:00 PM,Louisiana Tech Bulldogs at Old Dominion Monarchs,Old Dominion Monarchs,69%,5.2
+401923405,Sat Jan 2,2:00 PM,Boston University Terriers at Lehigh Mountain Hawks,Boston University Terriers,65%,3.9
+401917912,Sat Jan 2,2:00 PM,West Georgia Wolves at Bellarmine Knights,Bellarmine Knights,68%,5.0
+401922528,Sat Jan 2,2:00 PM,Evansville Purple Aces at Northern Iowa Panthers,Northern Iowa Panthers,68%,5.1
+401911970,Sat Jan 2,2:00 PM,Louisiana Tech Bulldogs at Old Dominion Monarchs,Old Dominion Monarchs,69%,5.3
 401911070,Sat Jan 2,2:00 PM,Buffalo Bulls at Kent State Golden Flashes,Kent State Golden Flashes,70%,5.6
-401918103,Sat Jan 2,2:00 PM,Miami Hurricanes at Pittsburgh Panthers,Miami Hurricanes,70%,5.7
-401913272,Sat Jan 2,2:00 PM,Vermont Catamounts at Binghamton Bearcats,Vermont Catamounts,72%,6.0
-401905221,Sat Jan 2,2:00 PM,Elon Phoenix at William & Mary Tribe,William & Mary Tribe,72%,6.2
+401918103,Sat Jan 2,2:00 PM,Miami Hurricanes at Pittsburgh Panthers,Miami Hurricanes,71%,5.8
+401905221,Sat Jan 2,2:00 PM,Elon Phoenix at William & Mary Tribe,William & Mary Tribe,72%,6.3
+401925904,Sat Jan 2,2:00 PM,North Carolina Central Eagles at Norfolk State Spartans,Norfolk State Spartans,75%,7.0
+401913272,Sat Jan 2,2:00 PM,Vermont Catamounts at Binghamton Bearcats,Vermont Catamounts,76%,7.4
 401911072,Sat Jan 2,2:00 PM,Western Michigan Broncos at Akron Zips,Akron Zips,76%,7.5
-401925904,Sat Jan 2,2:00 PM,North Carolina Central Eagles at Norfolk State Spartans,Norfolk State Spartans,76%,7.6
-401905610,Sat Jan 2,2:00 PM,Middle Tennessee Blue Raiders at Kennesaw State Owls,Kennesaw State Owls,78%,8.1
-401911071,Sat Jan 2,2:00 PM,Eastern Michigan Eagles at Miami (OH) RedHawks,Miami (OH) RedHawks,80%,8.9
-401911069,Sat Jan 2,2:00 PM,Ball State Cardinals at Massachusetts Minutemen,Massachusetts Minutemen,80%,9.0
+401905610,Sat Jan 2,2:00 PM,Middle Tennessee Blue Raiders at Kennesaw State Owls,Kennesaw State Owls,78%,8.2
+401911069,Sat Jan 2,2:00 PM,Ball State Cardinals at Massachusetts Minutemen,Massachusetts Minutemen,79%,8.4
+401911071,Sat Jan 2,2:00 PM,Eastern Michigan Eagles at Miami (OH) RedHawks,Miami (OH) RedHawks,80%,8.8
 401921782,Sat Jan 2,2:00 PM,USC Trojans at Indiana Hoosiers,Indiana Hoosiers,82%,9.5
-401922238,Sat Jan 2,2:00 PM,Eastern Kentucky Colonels at Queens University Royals,Queens University Royals,84%,10.5
-401911968,Sat Jan 2,2:00 PM,Troy Trojans at James Madison Dukes,James Madison Dukes,85%,11.1
-401927638,Sat Jan 2,2:00 PM,UTSA Roadrunners at Temple Owls,Temple Owls,87%,11.9
-401921895,Sat Jan 2,2:00 PM,Washington Huskies at Michigan Wolverines,Michigan Wolverines,88%,12.4
+401922238,Sat Jan 2,2:00 PM,Eastern Kentucky Colonels at Queens University Royals,Queens University Royals,84%,10.6
+401911968,Sat Jan 2,2:00 PM,Troy Trojans at James Madison Dukes,James Madison Dukes,84%,10.6
+401921895,Sat Jan 2,2:00 PM,Washington Huskies at Michigan Wolverines,Michigan Wolverines,87%,12.1
+401927638,Sat Jan 2,2:00 PM,UTSA Roadrunners at Temple Owls,Temple Owls,88%,12.2
 401921292,Sat Jan 2,2:00 PM,Holy Cross Crusaders at American University Eagles,American University Eagles,93%,15.7
 401918100,Sat Jan 2,2:15 PM,California Golden Bears at Duke Blue Devils,Duke Blue Devils,96%,18.7
-401927216,Sat Jan 2,2:30 PM,Dayton Flyers at Davidson Wildcats,Davidson Wildcats,69%,5.2
+401927216,Sat Jan 2,2:30 PM,Dayton Flyers at Davidson Wildcats,Davidson Wildcats,69%,5.1
 401911966,Sat Jan 2,3:00 PM,Southern Miss Golden Eagles at Georgia Southern Eagles,Georgia Southern Eagles,55%,1.2
-401925668,Sat Jan 2,3:00 PM,Mississippi Valley State Delta Devils at Alabama State Hornets,Alabama State Hornets,61%,2.8
-401911074,Sat Jan 2,3:00 PM,Toledo Rockets at Central Michigan Chippewas,Toledo Rockets,68%,5.1
-401922530,Sat Jan 2,3:00 PM,Southern Illinois Salukis at Valparaiso Beacons,Valparaiso Beacons,71%,5.8
+401911074,Sat Jan 2,3:00 PM,Toledo Rockets at Central Michigan Chippewas,Toledo Rockets,64%,3.8
+401925668,Sat Jan 2,3:00 PM,Mississippi Valley State Delta Devils at Alabama State Hornets,Alabama State Hornets,69%,5.3
+401922530,Sat Jan 2,3:00 PM,Southern Illinois Salukis at Valparaiso Beacons,Valparaiso Beacons,70%,5.5
 401918106,Sat Jan 2,3:30 PM,Virginia Tech Hokies at Wake Forest Demon Deacons,Wake Forest Demon Deacons,57%,1.8
-401905608,Sat Jan 2,3:30 PM,Florida International Panthers at Sam Houston Bearkats,Sam Houston Bearkats,73%,6.6
+401905608,Sat Jan 2,3:30 PM,Florida International Panthers at Sam Houston Bearkats,Sam Houston Bearkats,73%,6.5
 401902304,Sat Jan 2,3:30 PM,South Carolina Gamecocks at LSU Tigers,LSU Tigers,85%,10.8
-401921896,Sat Jan 2,3:45 PM,Michigan State Spartans at Nebraska Cornhuskers,Nebraska Cornhuskers,65%,4.0
-401918107,Sat Jan 2,4:00 PM,North Carolina Tar Heels at Boston College Eagles,Boston College Eagles,53%,0.7
+401925719,Sat Jan 2,3:30 PM,Bethune-Cookman Wildcats at Florida A&M Rattlers,Bethune-Cookman Wildcats,93%,15.5
+401921896,Sat Jan 2,3:45 PM,Michigan State Spartans at Nebraska Cornhuskers,Nebraska Cornhuskers,62%,3.3
+401918107,Sat Jan 2,4:00 PM,North Carolina Tar Heels at Boston College Eagles,Boston College Eagles,53%,0.8
 401913434,Sat Jan 2,4:00 PM,Portland State Vikings at Montana Grizzlies,Portland State Vikings,54%,1.1
+401902306,Sat Jan 2,4:00 PM,Kentucky Wildcats at Oklahoma Sooners,Oklahoma Sooners,54%,1.2
 401917397,Sat Jan 2,4:00 PM,Cal State Northridge Matadors at Utah Valley Wolverines,Utah Valley Wolverines,62%,3.2
 401911841,Sat Jan 2,4:00 PM,Tennessee Tech Golden Eagles at Furman Paladins,Furman Paladins,62%,3.2
 401927218,Sat Jan 2,4:00 PM,Fordham Rams at La Salle Explorers,Fordham Rams,64%,3.8
+401921042,Sat Jan 2,4:00 PM,Jackson State Tigers at Alcorn State Braves,Jackson State Tigers,65%,4.1
 401927637,Sat Jan 2,4:00 PM,East Carolina Pirates at UAB Blazers,UAB Blazers,66%,4.3
-401921042,Sat Jan 2,4:00 PM,Jackson State Tigers at Alcorn State Braves,Jackson State Tigers,69%,5.2
-401902303,Sat Jan 2,4:00 PM,Missouri Tigers at Arkansas Razorbacks,Arkansas Razorbacks,73%,6.4
 401911969,Sat Jan 2,4:00 PM,Arkansas State Red Wolves at Marshall Thundering Herd,Marshall Thundering Herd,75%,7.2
-401913271,Sat Jan 2,4:00 PM,Maine Black Bears at Bryant Bulldogs,Bryant Bulldogs,79%,8.4
-401917395,Sat Jan 2,4:00 PM,UC Santa Barbara Gauchos at UC Riverside Highlanders,UC Santa Barbara Gauchos,80%,9.0
-401922775,Sat Jan 2,4:00 PM,Utah Utes at UCF Knights,UCF Knights,82%,9.7
-401927221,Sat Jan 2,4:00 PM,Saint Joseph's Hawks at George Washington Revolutionaries,George Washington Revolutionaries,83%,10.2
+401913271,Sat Jan 2,4:00 PM,Maine Black Bears at Bryant Bulldogs,Bryant Bulldogs,78%,8.1
+401902303,Sat Jan 2,4:00 PM,Missouri Tigers at Arkansas Razorbacks,Arkansas Razorbacks,78%,8.2
+401917395,Sat Jan 2,4:00 PM,UC Santa Barbara Gauchos at UC Riverside Highlanders,UC Santa Barbara Gauchos,80%,8.9
+401927221,Sat Jan 2,4:00 PM,Saint Joseph's Hawks at George Washington Revolutionaries,George Washington Revolutionaries,84%,10.3
+401922775,Sat Jan 2,4:00 PM,Utah Utes at UCF Knights,UCF Knights,83%,10.3
 401905220,Sat Jan 2,4:00 PM,North Carolina A&T Aggies at Charleston Cougars,Charleston Cougars,87%,12.0
-401925645,Sat Jan 2,4:00 PM,Arkansas-Pine Bluff Golden Lions at Alabama A&M Bulldogs,Alabama A&M Bulldogs,91%,14.4
-401927222,Sat Jan 2,4:00 PM,St. Bonaventure Bonnies at Saint Louis Billikens,Saint Louis Billikens,92%,15.2
+401927222,Sat Jan 2,4:00 PM,St. Bonaventure Bonnies at Saint Louis Billikens,Saint Louis Billikens,90%,13.3
 401905611,Sat Jan 2,4:00 PM,Missouri State Bears at New Mexico State Aggies,New Mexico State Aggies,93%,15.4
-401927219,Sat Jan 2,4:30 PM,George Mason Patriots at Rhode Island Rams,George Mason Patriots,59%,2.4
-401911689,Sat Jan 2,4:30 PM,SIU Edwardsville Cougars at Western Illinois Leathernecks,SIU Edwardsville Cougars,66%,4.4
-401911699,Sat Jan 2,4:30 PM,Southern Indiana Screaming Eagles at Southeast Missouri State Redhawks,Southeast Missouri State Redhawks,67%,4.7
+401927219,Sat Jan 2,4:30 PM,George Mason Patriots at Rhode Island Rams,George Mason Patriots,59%,2.3
+401911689,Sat Jan 2,4:30 PM,SIU Edwardsville Cougars at Western Illinois Leathernecks,SIU Edwardsville Cougars,66%,4.5
+401911699,Sat Jan 2,4:30 PM,Southern Indiana Screaming Eagles at Southeast Missouri State Redhawks,Southeast Missouri State Redhawks,68%,4.8
 401911564,Sat Jan 2,4:30 PM,UT Martin Skyhawks at Lindenwood Lions,UT Martin Skyhawks,68%,4.8
-401925054,Sat Jan 2,4:30 PM,New Orleans Privateers at Northwestern State Demons,Northwestern State Demons,78%,8.0
-401924959,Sat Jan 2,4:30 PM,Incarnate Word Cardinals at Houston Christian Huskies,Houston Christian Huskies,85%,11.0
-401911548,Sat Jan 2,4:30 PM,Tennessee State Tigers at Eastern Illinois Panthers,Tennessee State Tigers,89%,13.0
-401911840,Sat Jan 2,5:00 PM,East Tennessee State Buccaneers at Samford Bulldogs,East Tennessee State Buccaneers,50%,0.0
+401925054,Sat Jan 2,4:30 PM,New Orleans Privateers at Northwestern State Demons,Northwestern State Demons,80%,8.8
+401924959,Sat Jan 2,4:30 PM,Incarnate Word Cardinals at Houston Christian Huskies,Houston Christian Huskies,82%,9.7
+401925929,Sat Jan 2,4:30 PM,South Carolina State Bulldogs at Howard Bison,Howard Bison,87%,11.7
+401911548,Sat Jan 2,4:30 PM,Tennessee State Tigers at Eastern Illinois Panthers,Tennessee State Tigers,89%,13.1
+401911840,Sat Jan 2,5:00 PM,East Tennessee State Buccaneers at Samford Bulldogs,Samford Bulldogs,51%,0.2
 401921272,Sat Jan 2,5:00 PM,Army Black Knights at Loyola Maryland Greyhounds,Army Black Knights,51%,0.2
-401925636,Sat Jan 2,5:00 PM,Delaware State Hornets at Coppin State Eagles,Coppin State Eagles,53%,0.7
+401911422,Sat Jan 2,5:00 PM,Hawai'i Rainbow Warriors at San José State Spartans,San José State Spartans,57%,1.7
+401925636,Sat Jan 2,5:00 PM,Delaware State Hornets at Coppin State Eagles,Coppin State Eagles,60%,2.7
+401928364,Sat Jan 2,5:00 PM,Southern Jaguars at Texas Southern Tigers,Texas Southern Tigers,61%,2.9
 401913431,Sat Jan 2,5:00 PM,Utah Tech Trailblazers at Eastern Washington Eagles,Eastern Washington Eagles,65%,4.1
-401922229,Sat Jan 2,5:00 PM,North Florida Ospreys at Tarleton State Texans,Tarleton State Texans,68%,4.9
+401905609,Sat Jan 2,5:00 PM,Western Kentucky Hilltoppers at Jacksonville State Gamecocks,Western Kentucky Hilltoppers,67%,4.5
 401920715,Sat Jan 2,5:00 PM,North Alabama Lions at Lipscomb Bisons,Lipscomb Bisons,69%,5.1
-401905609,Sat Jan 2,5:00 PM,Western Kentucky Hilltoppers at Jacksonville State Gamecocks,Western Kentucky Hilltoppers,74%,6.9
+401922229,Sat Jan 2,5:00 PM,North Florida Ospreys at Tarleton State Texans,Tarleton State Texans,72%,6.3
 401913432,Sat Jan 2,5:00 PM,Southern Utah Thunderbirds at Idaho Vandals,Idaho Vandals,82%,9.6
-401922529,Sat Jan 2,5:00 PM,Indiana State Sycamores at Illinois State Redbirds,Illinois State Redbirds,91%,14.1
-401925103,Sat Jan 2,5:30 PM,Texas A&M-Corpus Christi Islanders at UT Rio Grande Valley Vaqueros,UT Rio Grande Valley Vaqueros,56%,1.5
-401920824,Sat Jan 2,5:30 PM,SE Louisiana Lions at Stephen F. Austin Lumberjacks,Stephen F. Austin Lumberjacks,89%,12.8
-401902305,Sat Jan 2,6:00 PM,Alabama Crimson Tide at Mississippi State Bulldogs,Alabama Crimson Tide,53%,0.9
-401927220,Sat Jan 2,6:00 PM,Loyola Chicago Ramblers at Richmond Spiders,Richmond Spiders,57%,1.9
+401922529,Sat Jan 2,5:00 PM,Indiana State Sycamores at Illinois State Redbirds,Illinois State Redbirds,89%,13.1
+401925645,Sat Jan 2,5:00 PM,Arkansas-Pine Bluff Golden Lions at Alabama A&M Bulldogs,Alabama A&M Bulldogs,91%,14.4
+401925103,Sat Jan 2,5:30 PM,Texas A&M-Corpus Christi Islanders at UT Rio Grande Valley Vaqueros,UT Rio Grande Valley Vaqueros,58%,2.1
+401926122,Sat Jan 2,5:30 PM,Grambling Tigers at Prairie View A&M Panthers,Grambling Tigers,65%,4.2
+401920824,Sat Jan 2,5:30 PM,SE Louisiana Lions at Stephen F. Austin Lumberjacks,Stephen F. Austin Lumberjacks,88%,12.4
+401902305,Sat Jan 2,6:00 PM,Alabama Crimson Tide at Mississippi State Bulldogs,Mississippi State Bulldogs,50%,0.1
+401927220,Sat Jan 2,6:00 PM,Loyola Chicago Ramblers at Richmond Spiders,Richmond Spiders,57%,1.8
 401913433,Sat Jan 2,6:00 PM,Northern Arizona Lumberjacks at Idaho State Bengals,Northern Arizona Lumberjacks,57%,1.9
-401921894,Sat Jan 2,6:00 PM,UCLA Bruins at Maryland Terrapins,UCLA Bruins,60%,2.6
-401902310,Sat Jan 2,6:00 PM,Florida Gators at Texas Longhorns,Texas Longhorns,60%,2.8
-401920988,Sat Jan 2,6:00 PM,Nicholls Colonels at East Texas A&M Lions,East Texas A&M Lions,68%,4.9
-401905607,Sat Jan 2,6:00 PM,Delaware Blue Hens at Liberty Flames,Liberty Flames,74%,6.7
-401918101,Sat Jan 2,6:00 PM,Stanford Cardinal at Louisville Cardinals,Louisville Cardinals,87%,11.9
+401902310,Sat Jan 2,6:00 PM,Florida Gators at Texas Longhorns,Texas Longhorns,59%,2.4
+401921894,Sat Jan 2,6:00 PM,UCLA Bruins at Maryland Terrapins,UCLA Bruins,64%,3.9
+401920988,Sat Jan 2,6:00 PM,Nicholls Colonels at East Texas A&M Lions,East Texas A&M Lions,67%,4.6
+401905607,Sat Jan 2,6:00 PM,Delaware Blue Hens at Liberty Flames,Liberty Flames,74%,6.8
+401918101,Sat Jan 2,6:00 PM,Stanford Cardinal at Louisville Cardinals,Louisville Cardinals,87%,11.8
 401918102,Sat Jan 2,6:00 PM,SMU Mustangs at Virginia Cavaliers,Virginia Cavaliers,91%,14.1
-401917394,Sat Jan 2,7:00 PM,UC Irvine Anteaters at Cal State Fullerton Titans,UC Irvine Anteaters,63%,3.5
-401917976,Sat Jan 2,7:00 PM,Jacksonville Dolphins at Abilene Christian Wildcats,Abilene Christian Wildcats,69%,5.2
-401917597,Sat Jan 2,7:00 PM,Santa Clara Broncos at Pacific Tigers,Santa Clara Broncos,74%,6.8
-401917599,Sat Jan 2,7:00 PM,Denver Pioneers at San Francisco Dons,San Francisco Dons,77%,8.0
-401905216,Sat Jan 2,7:00 PM,Northeastern Huskies at UNC Wilmington Seahawks,UNC Wilmington Seahawks,89%,13.0
+401917394,Sat Jan 2,7:00 PM,UC Irvine Anteaters at Cal State Fullerton Titans,UC Irvine Anteaters,68%,4.9
+401917976,Sat Jan 2,7:00 PM,Jacksonville Dolphins at Abilene Christian Wildcats,Abilene Christian Wildcats,69%,5.1
+401917597,Sat Jan 2,7:00 PM,Santa Clara Broncos at Pacific Tigers,Santa Clara Broncos,72%,6.2
+401917599,Sat Jan 2,7:00 PM,Denver Pioneers at San Francisco Dons,San Francisco Dons,78%,8.1
+401905216,Sat Jan 2,7:00 PM,Northeastern Huskies at UNC Wilmington Seahawks,UNC Wilmington Seahawks,80%,9.1
 401922217,Sat Jan 2,8:00 PM,Florida Gulf Coast Eagles at Little Rock Trojans,Florida Gulf Coast Eagles,51%,0.3
+401902309,Sat Jan 2,8:00 PM,Vanderbilt Commodores at Tennessee Volunteers,Vanderbilt Commodores,53%,0.8
 401917393,Sat Jan 2,8:00 PM,Cal Poly Mustangs at California Baptist Lancers,Cal Poly Mustangs,55%,1.4
-401917598,Sat Jan 2,8:00 PM,Pepperdine Waves at Portland Pilots,Pepperdine Waves,61%,3.0
+401917598,Sat Jan 2,8:00 PM,Pepperdine Waves at Portland Pilots,Pepperdine Waves,61%,3.1
 401911537,Sat Jan 2,8:00 PM,New Mexico Lobos at UTEP Miners,New Mexico Lobos,77%,7.8
-401922771,Sat Jan 2,8:00 PM,Colorado Buffaloes at Oklahoma State Cowboys,Oklahoma State Cowboys,81%,9.4
-401925020,Sat Jan 2,8:00 PM,Lamar Cardinals at McNeese Cowboys,McNeese Cowboys,86%,11.5
-401911403,Sat Jan 2,8:00 PM,Grand Canyon Lopes at UC Davis Aggies,Grand Canyon Lopes,89%,12.7
-401921836,Sat Jan 2,8:00 PM,Illinois Fighting Illini at Wisconsin Badgers,Illinois Fighting Illini,90%,13.4
-401922773,Sat Jan 2,8:00 PM,TCU Horned Frogs at Houston Cougars,Houston Cougars,91%,13.8
+401922771,Sat Jan 2,8:00 PM,Colorado Buffaloes at Oklahoma State Cowboys,Oklahoma State Cowboys,84%,10.3
+401925020,Sat Jan 2,8:00 PM,Lamar Cardinals at McNeese Cowboys,McNeese Cowboys,88%,12.4
+401911403,Sat Jan 2,8:00 PM,Grand Canyon Lopes at UC Davis Aggies,Grand Canyon Lopes,88%,12.6
+401921836,Sat Jan 2,8:00 PM,Illinois Fighting Illini at Wisconsin Badgers,Illinois Fighting Illini,89%,13.1
 401913435,Sat Jan 2,8:00 PM,Northern Colorado Bears at Montana State Bobcats,Montana State Bobcats,91%,13.9
-401924917,Sat Jan 2,8:00 PM,North Dakota Fighting Hawks at UNLV Rebels,UNLV Rebels,94%,16.3
-401911438,Sat Jan 2,8:15 PM,Nevada Wolf Pack at Wyoming Cowboys,Nevada Wolf Pack,50%,0.0
-401902307,Sat Jan 2,8:30 PM,Auburn Tigers at Texas A&M Aggies,Auburn Tigers,53%,0.8
-401917396,Sat Jan 2,9:00 PM,UC San Diego Tritons at Long Beach State Beach,Long Beach State Beach,59%,2.3
-401917392,Sat Jan 2,10:00 PM,Cal State Bakersfield Roadrunners at Sacramento State Hornets,Sacramento State Hornets,55%,1.4
-401922770,Sat Jan 2,10:00 PM,BYU Cougars at Arizona State Sun Devils,BYU Cougars,56%,1.6
-401917596,Sat Jan 2,10:00 PM,Loyola Marymount Lions at Seattle U Redhawks,Seattle U Redhawks,85%,10.8
-401917595,Sat Jan 2,10:00 PM,San Diego Toreros at Saint Mary's Gaels,Saint Mary's Gaels,89%,12.7
-401920588,Sun Jan 3,12:00 PM,Villanova Wildcats at Georgetown Hoyas,Villanova Wildcats,53%,0.7
-401927641,Sun Jan 3,1:00 PM,Memphis Tigers at South Florida Bulls,Memphis Tigers,53%,0.8
-401921198,Sun Jan 3,1:00 PM,Fairfield Stags at Iona Gaels,Iona Gaels,60%,2.6
-401919220,Sun Jan 3,1:00 PM,Green Bay Phoenix at Detroit Mercy Titans,Green Bay Phoenix,67%,4.8
-401924814,Sun Jan 3,1:00 PM,Quinnipiac Bobcats at Merrimack Warriors,Merrimack Warriors,79%,8.4
-401924038,Sun Jan 3,2:00 PM,Winthrop Eagles at UNC Asheville Bulldogs,UNC Asheville Bulldogs,51%,0.1
-401920586,Sun Jan 3,2:00 PM,UConn Huskies at Creighton Bluejays,UConn Huskies,53%,0.8
-401920930,Sun Jan 3,2:00 PM,Manhattan Jaspers at Mount St. Mary's Mountaineers,Manhattan Jaspers,56%,1.6
-401919222,Sun Jan 3,2:00 PM,Northern Illinois Huskies at Robert Morris Colonials,Northern Illinois Huskies,69%,5.2
-401924799,Sun Jan 3,2:00 PM,Niagara Purple Eagles at Marist Red Foxes,Marist Red Foxes,75%,7.1
-401924871,Sun Jan 3,2:00 PM,Rider Broncs at Saint Peter's Peacocks,Saint Peter's Peacocks,76%,7.5
+401922773,Sat Jan 2,8:00 PM,TCU Horned Frogs at Houston Cougars,Houston Cougars,92%,14.5
+401924917,Sat Jan 2,8:00 PM,North Dakota Fighting Hawks at UNLV Rebels,UNLV Rebels,94%,16.4
+401911438,Sat Jan 2,8:15 PM,Nevada Wolf Pack at Wyoming Cowboys,Nevada Wolf Pack,51%,0.4
+401902307,Sat Jan 2,8:30 PM,Auburn Tigers at Texas A&M Aggies,Texas A&M Aggies,54%,1.1
+401917396,Sat Jan 2,9:00 PM,UC San Diego Tritons at Long Beach State Beach,Long Beach State Beach,58%,2.3
+401917392,Sat Jan 2,10:00 PM,Cal State Bakersfield Roadrunners at Sacramento State Hornets,Sacramento State Hornets,55%,1.3
+401922770,Sat Jan 2,10:00 PM,BYU Cougars at Arizona State Sun Devils,BYU Cougars,56%,1.7
+401917596,Sat Jan 2,10:00 PM,Loyola Marymount Lions at Seattle U Redhawks,Seattle U Redhawks,86%,11.2
+401917595,Sat Jan 2,10:00 PM,San Diego Toreros at Saint Mary's Gaels,Saint Mary's Gaels,88%,12.7
+401920588,Sun Jan 3,12:00 PM,Villanova Wildcats at Georgetown Hoyas,Georgetown Hoyas,52%,0.6
+401927641,Sun Jan 3,1:00 PM,Memphis Tigers at South Florida Bulls,Memphis Tigers,53%,0.7
+401921198,Sun Jan 3,1:00 PM,Fairfield Stags at Iona Gaels,Iona Gaels,60%,2.7
+401919220,Sun Jan 3,1:00 PM,Green Bay Phoenix at Detroit Mercy Titans,Green Bay Phoenix,68%,4.9
+401924814,Sun Jan 3,1:00 PM,Quinnipiac Bobcats at Merrimack Warriors,Merrimack Warriors,77%,7.9
+401920930,Sun Jan 3,2:00 PM,Manhattan Jaspers at Mount St. Mary's Mountaineers,Manhattan Jaspers,51%,0.3
+401924038,Sun Jan 3,2:00 PM,Winthrop Eagles at UNC Asheville Bulldogs,Winthrop Eagles,52%,0.6
+401920586,Sun Jan 3,2:00 PM,UConn Huskies at Creighton Bluejays,UConn Huskies,53%,0.7
+401919222,Sun Jan 3,2:00 PM,Northern Illinois Huskies at Robert Morris Colonials,Northern Illinois Huskies,69%,5.1
+401924799,Sun Jan 3,2:00 PM,Niagara Purple Eagles at Marist Red Foxes,Marist Red Foxes,74%,6.9
 401919224,Sun Jan 3,2:00 PM,Cleveland State Vikings at Northern Kentucky Norse,Northern Kentucky Norse,76%,7.5
-401927640,Sun Jan 3,2:00 PM,Florida Atlantic Owls at Tulsa Golden Hurricane,Tulsa Golden Hurricane,80%,8.8
+401924871,Sun Jan 3,2:00 PM,Rider Broncs at Saint Peter's Peacocks,Saint Peter's Peacocks,78%,8.1
+401927640,Sun Jan 3,2:00 PM,Florida Atlantic Owls at Tulsa Golden Hurricane,Tulsa Golden Hurricane,83%,10.0
 401920285,Sun Jan 3,2:00 PM,Canisius Golden Griffins at Sacred Heart Pioneers,Sacred Heart Pioneers,85%,10.7
 401919223,Sun Jan 3,2:00 PM,Purdue Fort Wayne Mastodons at Wright State Raiders,Wright State Raiders,94%,16.8
 401924036,Sun Jan 3,2:00 PM,South Carolina Upstate Spartans at High Point Panthers,High Point Panthers,>99%,27.5
 401919225,Sun Jan 3,3:00 PM,Youngstown State Penguins at IU Indianapolis Jaguars,IU Indianapolis Jaguars,50%,0.1
-401927639,Sun Jan 3,3:00 PM,Wichita State Shockers at Charlotte 49ers,Wichita State Shockers,54%,0.9
-401924037,Sun Jan 3,3:00 PM,Presbyterian Blue Hose at Longwood Lancers,Longwood Lancers,57%,1.9
-401919221,Sun Jan 3,3:00 PM,Milwaukee Panthers at Oakland Golden Grizzlies,Oakland Golden Grizzlies,67%,4.5
-401927754,Sun Jan 3,4:00 PM,Washington State Cougars at Fresno State Bulldogs,Washington State Cougars,58%,2.2
-401924035,Sun Jan 3,4:00 PM,Charleston Southern Buccaneers at Radford Highlanders,Radford Highlanders,74%,6.8
+401927639,Sun Jan 3,3:00 PM,Wichita State Shockers at Charlotte 49ers,Wichita State Shockers,53%,0.9
+401924037,Sun Jan 3,3:00 PM,Presbyterian Blue Hose at Longwood Lancers,Longwood Lancers,57%,1.8
+401919221,Sun Jan 3,3:00 PM,Milwaukee Panthers at Oakland Golden Grizzlies,Oakland Golden Grizzlies,67%,4.6
+401927754,Sun Jan 3,4:00 PM,Washington State Cougars at Fresno State Bulldogs,Washington State Cougars,59%,2.4
+401924035,Sun Jan 3,4:00 PM,Charleston Southern Buccaneers at Radford Highlanders,Radford Highlanders,73%,6.3
 401927642,Sun Jan 3,5:00 PM,Rice Owls at Tulane Green Wave,Tulane Green Wave,61%,3.0
 401920587,Sun Jan 3,5:00 PM,St. John's Red Storm at Butler Bulldogs,St. John's Red Storm,76%,7.4
-401921899,Sun Jan 3,7:30 PM,Minnesota Golden Gophers at Northwestern Wildcats,Minnesota Golden Gophers,74%,6.9
+401921899,Sun Jan 3,7:30 PM,Minnesota Golden Gophers at Northwestern Wildcats,Minnesota Golden Gophers,70%,5.4
+401911410,Mon Jan 4,6:00 PM,Pennsylvania Quakers at Princeton Tigers,Princeton Tigers,58%,2.2
+401920244,Mon Jan 4,6:30 PM,Harvard Crimson at Dartmouth Big Green,Harvard Crimson,55%,1.3
+401919815,Mon Jan 4,7:00 PM,Long Island University Sharks at New Haven Chargers,Long Island University Sharks,55%,1.2
+401919597,Mon Jan 4,7:00 PM,Wagner Seahawks at Central Connecticut Blue Devils,Central Connecticut Blue Devils,55%,1.4
+401919768,Mon Jan 4,7:00 PM,Fairleigh Dickinson Knights at Stonehill Skyhawks,Stonehill Skyhawks,57%,1.7
+401919794,Mon Jan 4,7:00 PM,Mercyhurst Lakers at Le Moyne Dolphins,Le Moyne Dolphins,62%,3.1
+401924997,Mon Jan 4,7:00 PM,UT Rio Grande Valley Vaqueros at Incarnate Word Cardinals,UT Rio Grande Valley Vaqueros,64%,3.9
+401911319,Mon Jan 4,7:00 PM,Brown Bears at Yale Bulldogs,Yale Bulldogs,75%,7.0
+401920825,Mon Jan 4,7:00 PM,SE Louisiana Lions at Lamar Cardinals,Lamar Cardinals,79%,8.4
+401925669,Mon Jan 4,7:00 PM,Arkansas-Pine Bluff Golden Lions at Alabama State Hornets,Alabama State Hornets,91%,14.3
+401920989,Mon Jan 4,7:30 PM,New Orleans Privateers at East Texas A&M Lions,East Texas A&M Lions,64%,3.8
+401925071,Mon Jan 4,7:30 PM,Northwestern State Demons at Nicholls Colonels,Northwestern State Demons,66%,4.4
+401922531,Mon Jan 4,7:30 PM,Murray State Racers at Bradley Braves,Murray State Racers,93%,15.7
+401926123,Mon Jan 4,8:00 PM,Southern Jaguars at Prairie View A&M Panthers,Prairie View A&M Panthers,53%,0.9
+401924960,Mon Jan 4,8:00 PM,Houston Christian Huskies at Texas A&M-Corpus Christi Islanders,Texas A&M-Corpus Christi Islanders,60%,2.7
+401928394,Mon Jan 4,8:30 PM,Grambling Tigers at Texas Southern Tigers,Grambling Tigers,59%,2.3
+401925646,Mon Jan 4,8:30 PM,Mississippi Valley State Delta Devils at Alabama A&M Bulldogs,Alabama A&M Bulldogs,70%,5.4
+401925036,Mon Jan 4,9:30 PM,Stephen F. Austin Lumberjacks at McNeese Cowboys,McNeese Cowboys,76%,7.5
+401922780,Tue Jan 5,6:00 PM,Oklahoma State Cowboys at West Virginia Mountaineers,West Virginia Mountaineers,65%,4.1
+401921904,Tue Jan 5,6:00 PM,UCLA Bruins at Rutgers Scarlet Knights,UCLA Bruins,72%,6.3
+401911076,Tue Jan 5,6:30 PM,Massachusetts Minutemen at Buffalo Bulls,Buffalo Bulls,60%,2.6
+401927643,Tue Jan 5,6:30 PM,UAB Blazers at Temple Owls,Temple Owls,76%,7.6
+401921902,Tue Jan 5,6:30 PM,Washington Huskies at Michigan State Spartans,Michigan State Spartans,96%,18.3
+401902314,Tue Jan 5,7:00 PM,Ole Miss Rebels at Kentucky Wildcats,Kentucky Wildcats,51%,0.3
+401922534,Tue Jan 5,7:00 PM,Valparaiso Beacons at Northern Iowa Panthers,Valparaiso Beacons,56%,1.5
+401911080,Tue Jan 5,7:00 PM,Bowling Green Falcons at Central Michigan Chippewas,Bowling Green Falcons,59%,2.3
+401902311,Tue Jan 5,7:00 PM,LSU Tigers at Alabama Crimson Tide,Alabama Crimson Tide,59%,2.4
+401911078,Tue Jan 5,7:00 PM,Miami (OH) RedHawks at Toledo Rockets,Miami (OH) RedHawks,60%,2.7
+401911075,Tue Jan 5,7:00 PM,Akron Zips at Ohio Bobcats,Akron Zips,62%,3.2
+401911079,Tue Jan 5,7:00 PM,Eastern Michigan Eagles at Western Michigan Broncos,Western Michigan Broncos,64%,3.9
+401918108,Tue Jan 5,7:00 PM,Wake Forest Demon Deacons at SMU Mustangs,SMU Mustangs,65%,3.9
+401918111,Tue Jan 5,7:00 PM,Duke Blue Devils at Syracuse Orange,Duke Blue Devils,68%,4.8
+401924710,Tue Jan 5,7:00 PM,Cornell Big Red at Columbia Lions,Columbia Lions,68%,5.1
+401911077,Tue Jan 5,7:00 PM,Kent State Golden Flashes at Ball State Cardinals,Kent State Golden Flashes,68%,5.1
+401922218,Tue Jan 5,7:00 PM,UT Arlington Mavericks at Florida Gulf Coast Eagles,Florida Gulf Coast Eagles,69%,5.2
+401922533,Tue Jan 5,7:00 PM,Southern Illinois Salukis at UIC Flames,UIC Flames,71%,5.8
+401921903,Tue Jan 5,7:00 PM,Michigan Wolverines at Nebraska Cornhuskers,Nebraska Cornhuskers,84%,10.5
+401918109,Tue Jan 5,7:00 PM,Miami Hurricanes at Georgia Tech Yellow Jackets,Miami Hurricanes,97%,20.4
+401922532,Tue Jan 5,7:30 PM,Belmont Bruins at Drake Bulldogs,Drake Bulldogs,64%,3.8
+401921901,Tue Jan 5,8:00 PM,USC Trojans at Maryland Terrapins,Maryland Terrapins,56%,1.5
+401922535,Tue Jan 5,8:00 PM,Indiana State Sycamores at Evansville Purple Aces,Evansville Purple Aces,63%,3.5
+401922777,Tue Jan 5,8:00 PM,Arizona State Sun Devils at TCU Horned Frogs,TCU Horned Frogs,70%,5.5
+401920589,Tue Jan 5,8:00 PM,Providence Friars at Marquette Golden Eagles,Marquette Golden Eagles,80%,8.9
+401911480,Tue Jan 5,8:30 PM,San José State Spartans at Air Force Falcons,San José State Spartans,69%,5.3
+401922778,Tue Jan 5,8:30 PM,Houston Cougars at Kansas State Wildcats,Houston Cougars,94%,16.2
+401902316,Tue Jan 5,9:00 PM,Texas A&M Aggies at Missouri Tigers,Texas A&M Aggies,52%,0.6
+401918110,Tue Jan 5,9:00 PM,Clemson Tigers at Boston College Eagles,Boston College Eagles,58%,2.1
+401911423,Tue Jan 5,9:00 PM,Hawai'i Rainbow Warriors at UC Davis Aggies,Hawai'i Rainbow Warriors,61%,2.9
+401911538,Tue Jan 5,9:00 PM,Wyoming Cowboys at UTEP Miners,Wyoming Cowboys,64%,3.7
+401902317,Tue Jan 5,9:00 PM,Texas Longhorns at Georgia Bulldogs,Texas Longhorns,71%,5.8
+401918112,Tue Jan 5,9:00 PM,North Carolina Tar Heels at Louisville Cardinals,Louisville Cardinals,81%,9.5
+401921900,Tue Jan 5,9:00 PM,Purdue Boilermakers at Illinois Fighting Illini,Illinois Fighting Illini,97%,19.2
+401911439,Tue Jan 5,10:00 PM,Nevada Wolf Pack at New Mexico Lobos,New Mexico Lobos,67%,4.7
+401911357,Tue Jan 5,10:30 PM,UNLV Rebels at Grand Canyon Lopes,Grand Canyon Lopes,87%,11.8
+401922779,Tue Jan 5,11:00 PM,Iowa State Cyclones at Colorado Buffaloes,Iowa State Cyclones,74%,6.9
