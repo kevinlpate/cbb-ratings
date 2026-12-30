@@ -26,22 +26,28 @@
   function setGrade(id, g) { const el = $(id); if (!el) return; el.textContent = g; el.className = el.className.replace(/\bg[A-Fx]\b/g, '').trim() + ' ' + gclass(g); }
 
   // ---- lollipop chart: rows [{label, value(text), p}] ----
+  // Statcast-style percentile bars: grey track 0-100, a filled bar to the player's percentile and a circle carrying
+  // the percentile number, coloured blue (low) -> grey (50th) -> red (high); grade letter and his number on the right.
+  const pctColor = d3.scaleLinear([0, 50, 100], ['#2f5fae', '#9a9a9a', '#cf2a2a']).interpolate(d3.interpolateRgb).clamp(true);
   function lolli(el, rows) {
     el.replaceChildren();
-    const W = Math.max(280, el.clientWidth || 600), rh = 30, L = Math.min(150, W * 0.32), R = 92, top = 22;
+    const W = Math.max(280, el.clientWidth || 600), rh = 32, L = Math.min(150, W * 0.32), R = 112, top = 22;
     const H = top + rows.length * rh + 6;
-    const x = d3.scaleLinear([0, 100], [L, W - R]);
-    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img');
-    [0, 25, 50, 75, 100].forEach(t => {
-      svg.append('line').attr('x1', x(t)).attr('x2', x(t)).attr('y1', top - 6).attr('y2', H - 4).attr('class', t === 50 ? 'mid' : 'grid');
-      svg.append('text').attr('x', x(t)).attr('y', top - 10).attr('text-anchor', 'middle').attr('class', 'ax').text(t);
-    });
+    const x = d3.scaleLinear([0, 100], [L + 12, W - R - 12]);
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+      .attr('aria-label', 'Percentile ranks: ' + rows.map(r => r.label + ' ' + (Number.isNaN(r.p) ? 'n/a' : Math.round(r.p))).join(', '));
+    [['Poor', 0], ['Average', 50], ['Great', 100]].forEach(([t, v]) =>
+      svg.append('text').attr('x', x(v)).attr('y', top - 10).attr('text-anchor', 'middle').attr('class', 'ax').text(t));
     rows.forEach((r, i) => {
       const y = top + i * rh + rh / 2; const p = r.p; const g = grade(p);
       svg.append('text').attr('x', 0).attr('y', y + 4).attr('class', 'lab').text(r.label);
+      svg.append('line').attr('x1', x(0)).attr('x2', x(100)).attr('y1', y).attr('y2', y).attr('class', 'track');
+      svg.append('line').attr('x1', x(50)).attr('x2', x(50)).attr('y1', y - 6).attr('y2', y + 6).attr('class', 'mid');
       if (!Number.isNaN(p)) {
-        svg.append('line').attr('x1', x(0)).attr('x2', x(p)).attr('y1', y).attr('y2', y).attr('class', 'stem ' + gclass(g));
-        svg.append('circle').attr('cx', x(p)).attr('cy', y).attr('r', 6).attr('class', 'dot ' + gclass(g));
+        const c = pctColor(p);
+        svg.append('line').attr('x1', x(0)).attr('x2', x(p)).attr('y1', y).attr('y2', y).attr('class', 'fill').attr('stroke', c);
+        svg.append('circle').attr('cx', x(p)).attr('cy', y).attr('r', 12).attr('fill', c).attr('class', 'pdot');
+        svg.append('text').attr('x', x(p)).attr('y', y + 4).attr('text-anchor', 'middle').attr('class', 'pnum').text(Math.round(p));
       }
       svg.append('text').attr('x', W - R + 10).attr('y', y + 4).attr('class', 'gl ' + gclass(g)).text(g);
       svg.append('text').attr('x', W).attr('y', y + 4).attr('text-anchor', 'end').attr('class', 'val').text(r.value);
@@ -93,10 +99,11 @@
   }
 
   // ---- players ----
+  const P100 = (v) => f1(v) + ' /100';
   const SK = [['3PT %', 'tpm_pct', v => f1(v) + '%'], ['2PT %', 'fg2m_pct', v => f1(v) + '%'], ['FT %', 'ftm_pct', v => f1(v) + '%'],
-    ['Off. rebounds', 'oreb100', f1], ['Def. rebounds', 'dreb100', f1], ['Assists', 'ast100', f1], ['Turnovers', 'tov100', f1],
-    ['Steals', 'stl100', f1], ['Blocks', 'blk100', f1], ['Fouls', 'pf100', f1], ['Usage', 'usage', f1],
-    ['Off. court impact', 'court_o', sg], ['Def. court impact', 'court_d', sg]];
+    ['Off. rebounds', 'oreb100', P100], ['Def. rebounds', 'dreb100', P100], ['Assists', 'ast100', P100], ['Turnovers', 'tov100', P100],
+    ['Steals', 'stl100', P100], ['Blocks', 'blk100', P100], ['Fouls', 'pf100', P100], ['Usage', 'usage', v => f1(v) + '%'],
+    ['Off. court impact', 'court_o', v => sg(v) + ' /100'], ['Def. court impact', 'court_d', v => sg(v) + ' /100']];
   const pk = (k) => k + (basis === 'pos' ? '_pg' : '_p');
 
   function drawPlayer() {

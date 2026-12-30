@@ -55,6 +55,11 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
 .pr .card .note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); }
 .pr .tile .label { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
 .pr .tile .big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: var(--cds-gap-xs) 0; font-variant-numeric: tabular-nums; line-height: 1.15; }
+#headline { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+@media (min-width: 900px) { #headline { grid-template-columns: repeat(3, 1fr); } }
+.pr .tile .big.sm { font-size: var(--cds-font-size-heading, 1.25rem); }
+.pr .tile.click { cursor: pointer; }
+.pr .tile.click:hover { border-color: var(--color-fg-muted); }
 .pr .tile .sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
 .pr .controls { display: flex; gap: var(--cds-gap-sm); flex-wrap: wrap; align-items: center; margin-bottom: var(--cds-gap-sm); }
 .pr input[type=search] { font: inherit; font-size: var(--cds-font-size-body); padding: var(--cds-pad-xs) var(--cds-pad-sm); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-bg); color: var(--color-fg); min-width: 0; flex: 1 1 12rem; max-width: 22rem; }
@@ -109,6 +114,11 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
 .pr .lolli .grid { stroke: var(--color-border-line); }
 .pr .lolli line.mid { stroke: var(--color-fg-muted); stroke-dasharray: 3 3; }
 .pr .lolli .ax { fill: var(--color-fg-muted); font-size: 11px; }
+.pr .lolli .track { stroke: var(--color-border-line); stroke-width: 6; stroke-linecap: round; }
+.pr .lolli .fill { stroke-width: 6; stroke-linecap: round; opacity: 0.45; }
+.pr .lolli .mid { stroke: var(--color-fg-muted); stroke-width: 1; }
+.pr .lolli .pdot { stroke: var(--color-panel); stroke-width: 2; }
+.pr .lolli .pnum { fill: #fff; font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .pr .lolli .lab { fill: var(--color-fg); font-size: 13px; }
 .pr .lolli .val { fill: var(--color-fg-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
 .pr .lolli .gl { font-size: 13px; font-weight: 600; fill: var(--color-fg); }
@@ -149,7 +159,7 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
 
 <div class="pr">
   <header id="top">
-    <h1>2026-27 men's college basketball preseason ratings</h1>
+    <h1 id="home-title">2026-27 men's college basketball ratings</h1>
     <p class="lede dash-skeleton" id="takeaway" data-source="ratings">—</p>
   </header>
 
@@ -168,24 +178,34 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
 
   <section class="tiles" id="headline" data-tab="ratings">
     <div class="card tile" id="tile-top">
-      <div class="label">Preseason No. 1</div>
-      <div class="big dash-skeleton" data-source="ratings" data-field="team" data-row="0">—</div>
-      <div class="sub">ELO <span class="dash-skeleton" data-source="ratings" data-field="elo" data-row="0">—</span> · <span class="dash-skeleton" data-source="ratings" data-field="adj_em" data-row="0">—</span> pts per 100 better than average</div>
+      <div class="label">—</div>
+      <div class="big dash-skeleton">—</div>
+      <div class="sub"></div>
     </div>
     <div class="card tile" id="tile-riser">
-      <div class="label">Biggest climb from last season's final rating</div>
-      <div class="big dash-skeleton" data-source="movers" data-field="team" data-where="kind=riser">—</div>
-      <div class="sub">ELO <span data-source="movers" data-field="elo_change" data-where="kind=riser">—</span> · <span data-source="movers" data-field="transfer_min_pct" data-where="kind=riser">—</span>% of minutes from transfers</div>
+      <div class="label">—</div>
+      <div class="big dash-skeleton">—</div>
+      <div class="sub"></div>
     </div>
     <div class="card tile" id="tile-faller">
-      <div class="label">Biggest drop from last season's final rating</div>
-      <div class="big dash-skeleton" data-source="movers" data-field="team" data-where="kind=faller">—</div>
-      <div class="sub">ELO <span data-source="movers" data-field="elo_change" data-where="kind=faller">—</span> · <span data-source="movers" data-field="ret_min_pct" data-where="kind=faller">—</span>% of minutes returning</div>
+      <div class="label">—</div>
+      <div class="big dash-skeleton">—</div>
+      <div class="sub"></div>
     </div>
-    <div class="card tile" id="tile-portal">
-      <div class="label">Typical D1 roster this season</div>
-      <div class="big"><span class="dash-skeleton" data-source="league" data-field="median_ret" data-row="0">—</span>% returning</div>
-      <div class="sub"><span data-source="league" data-field="median_tr" data-row="0">—</span>% of last season's minutes arriving via D1 transfers (median team)</div>
+    <div class="card tile" id="tile-upset">
+      <div class="label">—</div>
+      <div class="big dash-skeleton">—</div>
+      <div class="sub"></div>
+    </div>
+    <div class="card tile" id="tile-gotw">
+      <div class="label">—</div>
+      <div class="big dash-skeleton">—</div>
+      <div class="sub"></div>
+    </div>
+    <div class="card tile" id="tile-next">
+      <div class="label">—</div>
+      <div class="big dash-skeleton">—</div>
+      <div class="sub"></div>
     </div>
   </section>
 
@@ -342,7 +362,8 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
       <p class="note">Box value is the box-score half of BPR (points per 100 possessions added vs an average D1 player), on the same scale every season; grade and percentile are within that season among players with 200+ minutes. Full BPR adds on-court impact from lineup data, which only exists from 2025-26 on (ESPN play-by-play has no substitutions before then), shown as squares on the chart. Heights before 2024-25 are mostly unknown, so those seasons use the position-average height. This season's row is 2026-27 games only, not blended.</p>
     </div>
 
-    <h3 class="sub-h">Skill grades</h3>
+    <h3 class="sub-h">Skill percentiles</h3>
+    <p class="note" style="margin-top:0">Each circle is his percentile among D1 players with 200+ minutes (or among his position, with "vs position"): 50 is average, 90 means better than 90% of players. For turnovers and fouls, fewer is better, so a high percentile means he commits few. Counting stats are per 100 possessions he is on the floor.</p>
     <div id="pp-chart" class="lolli" data-source="players"></div>
     <p class="note">Rates are per 100 possessions he was on the floor, pulled toward his position's average when the sample is small; shooting percentages likewise. Percentiles compare with D1 players who logged 200+ minutes, counting the 2025-26 weight (shooting: 40+ 3PA, 50+ 2PA, 30+ FTA). BPR = box-score value plus court impact, in points per 100 possessions a player adds to his lineup vs an average D1 player; a lineup's five BPRs add up to roughly its net rating. BPR, its offense/defense split and their grades are schedule-adjusted: the box-score half is corrected for the defenses and offenses he has faced (today's ratings) and home/road, by how much those move a player's box numbers game to game (court impact already accounts for opponents). Scoring, rebounding, playmaking, assists, turnovers, steals, blocks and fouls are schedule-adjusted the same way (each by how much opponents move it game to game). Usage and the shooting percentages are as played: adjusting them didn't hold up on held-out players this season.</p>
   </section>
@@ -868,8 +889,6 @@ function drawRatings() {
   const rows = st.data.map(r => ({ ...r, _elo: num(r.elo) }));
   const top = rows[0], second = rows[1];
   const gap = top._elo - second._elo;
-  take.textContent = `${top.team} opens No. 1, ${f0(gap)} ELO ahead of ${second.team}. ` +
-    `The ratings combine projected player talent, last season, program history, the freshman class and the coach's record against talent, and update every morning during the season.`;
   const q = document.getElementById('q').value.trim().toLowerCase();
   const keyIsText = sortKey === 'team' || sortKey === 'coach';
   let view = rows.filter(r => !q || String(r.team).toLowerCase().includes(q));
@@ -984,6 +1003,7 @@ dash.onData(() => {
 <script src="js/bracket.js"></script>
 <script src="js/gamepage.js"></script>
 <script src="js/recent.js"></script>
+<script src="js/home.js"></script>
 
 </main>
 <footer class="site-foot"><div class="in">Projections, not betting advice. Ratings and predictions are Pace &amp; Pate Analytics' own model, built from ESPN data via sportsdataverse (hoopR). Win probabilities above 99% are shown as &gt;99%.</div></footer>
